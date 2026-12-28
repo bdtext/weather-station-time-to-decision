@@ -1,0 +1,331 @@
+{
+  "study": "How long must a weather station be compared before it can be judged?",
+  "status": "FROZEN on 28 December 2026, before the test was run. Settings, pass marks and definitions are confirmed by the author.",
+  "years": {
+    "first_offset": 2024,
+    "uncertainty_then_new_offset": 2025,
+    "decisions": 2026,
+    "last_day": "2026-12-21",
+    "last_hour": "2026-12-21 18:00"
+  },
+  "time": {
+    "base": "UTC",
+    "hourly_match_max_minutes": 15,
+    "windows_start": "first hour of the year",
+    "windows_overlap": false
+  },
+  "data_rules": {
+    "quality_codes_removed": [
+      "2",
+      "3",
+      "4",
+      "6",
+      "7",
+      "A"
+    ],
+    "temperature_min_C": -60,
+    "temperature_max_C": 55,
+    "neighbour_min_share_of_hours_each_year": 0.8
+  },
+  "neighbours": {
+    "max_distance_km": 150,
+    "minimum_trusted": 3,
+    "stability_max_median_same_month_change_C": 0.5,
+    "stability_min_shared_months": 6,
+    "stability_min_share_of_hours_in_month": 0.5,
+    "median_min_neighbours_per_hour": "max(2, half of the trusted neighbours, rounded up)"
+  },
+  "complete_day": {
+    "max_missing_hours": 4,
+    "max_missing_hours_in_a_row": 3
+  },
+  "window": {
+    "min_share_of_hours": 0.8,
+    "min_share_of_complete_days": 0.8,
+    "lengths_days": [
+      1,
+      2,
+      3,
+      5,
+      7,
+      10,
+      14,
+      21,
+      30,
+      45
+    ],
+    "main_days": 14
+  },
+  "tolerances_C": {
+    "main": 1.0,
+    "hard_case": 0.5,
+    "reported_without_pass_mark": "0.5 to 2.0",
+    "reported_grid": [
+      0.5,
+      0.75,
+      1.0,
+      1.25,
+      1.5,
+      1.75,
+      2.0
+    ]
+  },
+  "decision": {
+    "D": "window mean of target minus reference, minus the offset",
+    "u": "root mean square of the 2025 window means after the 2024 offset is removed",
+    "k": "Student t with the coverage of 2 standard deviations: t.ppf(Phi(2), n-1), n = number of judged 2025 windows",
+    "k_when_all_windows_are_judged": {
+      "7": 2.05,
+      "14": 2.11,
+      "30": 2.25,
+      "45": 2.43
+    },
+    "accept": "abs(D) <= T - k*u",
+    "reject": "abs(D) >= T + k*u",
+    "otherwise": "wait",
+    "disagreement": "u_s = 1.253*s/sqrt(n) of the neighbour window means; if u_s is above its 95th percentile in 2025, use max(u, u_s)",
+    "k_coverage_in_standard_deviations": 2,
+    "spread_factor": 1.253,
+    "spread_percentile": 95
+  },
+  "prediction": "P_accept = max(0, 2*Phi((T - k*u)/u) - 1)",
+  "faults": {
+    "constant_bias_times_T": [
+      0,
+      0.25,
+      0.5,
+      0.75,
+      0.9,
+      0.999,
+      1.001,
+      1.1,
+      1.25,
+      1.5,
+      2,
+      3
+    ],
+    "both_signs": true,
+    "drift_C_per_month": [
+      0.1,
+      0.25
+    ],
+    "sun_bias_no_pass_mark": {
+      "hours_local": [
+        10,
+        17
+      ],
+      "daytime_mean_summer_C": 0.8,
+      "daytime_mean_winter_C": 0.3,
+      "repeat_at_factor": 2,
+      "mean_spring_and_autumn_C": 0.55,
+      "hours_are": "10, 11, ... 17 (eight hourly readings)",
+      "local_time": "UTC plus longitude/15, rounded to the whole hour"
+    },
+    "drift_starts": "zero at the first hour of 2026, then grows evenly; one month = 730.5 hours",
+    "one_faulty_neighbour_no_pass_mark": {
+      "size_C": 1.5,
+      "which": "every trusted neighbour in turn, both signs, averaged"
+    }
+  },
+  "simple_guess_curve_T1": {
+    "1": 0.0161,
+    "2": 0.1337,
+    "3": 0.2278,
+    "5": 0.3884,
+    "7": 0.4853,
+    "10": 0.5225,
+    "14": 0.6079,
+    "21": 0.6515,
+    "30": 0.659,
+    "45": 0.6425
+  },
+  "baselines": {
+    "simple_acceptance": "accept if abs(D) < T",
+    "two_u_guard_band": "k = 2, no disagreement check",
+    "risk_optimal_guard_band": "k = 1.645",
+    "lorenc_hammon": {
+      "prior_fault": 0.05,
+      "fault_spread_C": 5,
+      "certainty": 0.95,
+      "wait_if": "the probability of a fault is between 5% and 95%"
+    },
+    "fixed_limit": "flag if abs(5-day mean) > 0.5 C",
+    "delaine": {
+      "hour_compatible": "abs(d - 2025 mean) within the 2025 95th percentile",
+      "min_compatible_share": {
+        "7": 0.85,
+        "14": 0.88,
+        "30": 0.89
+      },
+      "published_share_also_reported": 0.75
+    },
+    "mdsva_neighbour_median": {
+      "hourly_limit": "2025 99th percentile of abs(d - 2025 mean)",
+      "max_flagged_share": {
+        "7": 0.048,
+        "14": 0.039,
+        "30": 0.03
+      }
+    },
+    "mdsva_published": {
+      "factors": "temperature only, others neutral",
+      "decay": 0.25,
+      "cut_off": "1% of 2025 scores"
+    },
+    "cusum_daily": {
+      "allowance_C": 0.5,
+      "limit_C_days": 15.5
+    },
+    "numbers": {
+      "two_u_k": 2.0,
+      "risk_optimal_k": 1.645,
+      "fixed_limit_C": 0.5,
+      "fixed_limit_days": 5,
+      "delaine_percentile": 95,
+      "mdsva_percentile": 99,
+      "mdsva_published_cut_off_percentile": 1
+    }
+  },
+  "pass_marks": [
+    {
+      "id": 1,
+      "main": true,
+      "question": "Are wrong decisions rare?",
+      "measure": "wrong decisions just inside and just outside T = 1 C, 14 days",
+      "pass": "average over the 67 locations with the upper 95% limit <= 0.05, for each",
+      "oklahoma": "3.6% and 3.6%"
+    },
+    {
+      "id": 2,
+      "question": "Is the chance of a decision predictable?",
+      "measure": "abs(predicted - observed) chance of accepting a healthy station, T = 1 C, all ten windows",
+      "pass": "average <= 15 points",
+      "oklahoma": "11.4 points"
+    },
+    {
+      "id": 3,
+      "question": "Is the prediction better than a simple guess?",
+      "measure": "error of the prediction minus error of simple_guess_curve_T1",
+      "pass": "below zero, with the 95% interval below zero",
+      "oklahoma": "11.4 against 22.2 points"
+    },
+    {
+      "id": 4,
+      "question": "Is 0.5 C beyond these references?",
+      "measure": "locations where 95% acceptance is not reached within 45 days",
+      "pass": "more than half",
+      "oklahoma": "99%"
+    },
+    {
+      "id": 5,
+      "question": "Does the method beat simple acceptance?",
+      "measure": "difference in wrong decisions just inside and just outside T",
+      "pass": "lower, with the 95% interval below zero",
+      "oklahoma": "3.6% against 50%"
+    },
+    {
+      "id": 6,
+      "question": "Does the method beat fixed-threshold MDSVA?",
+      "measure": "rejection of 1.5 and 2 C bias at the same false-rejection rate (5%), 14 days, score = abs(D) divided by the uncertainty after the disagreement check",
+      "pass": "higher, with the 95% interval above zero",
+      "oklahoma": "1.5 C: 94% against 25%; 2 C: 99% against 47%"
+    },
+    {
+      "id": 7,
+      "question": "Is the method useful?",
+      "measure": "share of all windows, T = 1 C, 14 days: healthy station accepted, and 2 C bias rejected; windows that cannot be judged count as waiting",
+      "pass": "average over the 67 locations with the lower 95% limit > 0.50, for each",
+      "oklahoma": "57% and 75%"
+    }
+  ],
+  "confidence_intervals": {
+    "unit": "location (each paired location is the average of its two stations)",
+    "method": "bootstrap over the 67 locations, percentile",
+    "resamples": 10000,
+    "seed": 20261228
+  },
+  "failing_location": "at least 4 wrong windows in the same direction, T = 1 C, 14 days; no pass mark",
+  "checksums_sha256": {
+    "run_test.py": "22603b157f4818ddb236f1ed4fe1bfc5e55178a984792e49b9c32a9b46d3b7c1",
+    "noaa_test_data_for_chat.zip": "45a7711b997b3131b14feabacd0cfbb6372ec6ed86ce23d0fdaea24ec6399134",
+    "wide_test_zips": {
+      "noaa_wide_test_part1.zip": "3f96abda804bdbd78e4453ac75095472296faf18b291f457c5ccaee9fbfb92ab",
+      "noaa_wide_test_part2.zip": "008ce327b8248a9fcccdf0cc15245e937e530a0e35147c17edff70a0eb719a44",
+      "noaa_wide_test_part3.zip": "109a6c300aad25a65dadbca2c12342554654326a1ffd49ab2d92ded81aaf00cf",
+      "noaa_wide_test_part4.zip": "3e18dccef0a2f162141f5843305e694526e514e0c61079bcd54e2c9063f02d32"
+    },
+    "oklahoma_noaa_data_for_chat.zip": "283de40ea6e922293d444cedac90cde5421a1e03d33c56ca0cc82c9bf79d729f"
+  },
+  "locations": {
+    "expected": 67,
+    "paired": 7,
+    "targets": 74,
+    "development_targets": [
+      "OK_Goodwell_2_E",
+      "OK_Goodwell_2_SE",
+      "OK_Stillwater_2_W",
+      "OK_Stillwater_5_WNW"
+    ]
+  },
+  "pass_limits": {
+    "1_highest_wrong": 0.05,
+    "2_highest_average_error": 0.15,
+    "4_acceptance": 0.95,
+    "4_more_than_share": 0.5,
+    "6_false_rejections": 0.05,
+    "6_biases_C": [
+      1.5,
+      2
+    ],
+    "7_lowest_share": 0.5,
+    "failing_location_windows": 4
+  },
+  "wrong_decision": "bias smaller than the tolerance: reject; bias larger than the tolerance: accept; waiting is not wrong",
+  "definitions_confirmed_28_December_2026": {
+    "1_fewer_than_3_trusted": "no result in marks 1, 2, 3, 5 and 6; waiting in mark 7; not reached in mark 4; the number is always reported. The same holds for a station that has no window that can be judged. A paired location with one usable station uses that station in marks 1, 2, 3, 5 and 6, and the average of both in marks 4 and 7",
+    "2_confidence_intervals": "resample the locations that have a result for the mark, 10,000 times, seed 20261228, 2.5th and 97.5th percentiles",
+    "3_mark_6": "both cut-offs come from the healthy windows of the test year, equal weight for each location; windows exactly at the cut-off are counted in part, so that both methods have exactly 5% false rejections; the cut-offs are set again in every resample",
+    "4_season": "season of the middle day of the window (day 8 of 14); winter is December to February",
+    "5_distance_and_height": "mean over the trusted neighbours; size of the height difference, without its sign; neighbours without a height are left out of the height mean",
+    "6_main_result": "median of the trusted neighbours; partner station and nearest trusted neighbour are reported beside it, without the disagreement check, which needs several neighbours",
+    "7_wmo_target": "the 0.5 C limit is a fixed choice of this study and does not follow later changes by WMO",
+    "marks_5_and_6": "the pass mark must be met for each case separately (just inside and just outside; 1.5 and 2 C)",
+    "failing_paired_location": "a paired location fails if either of its two stations fails; exact binomial interval",
+    "daily_check": "start at each separate 45-day block, add one day at a time, stop at the first accept or reject",
+    "equally_near_reports": "if two reports are equally near to the hour, the later one is used (as in development)",
+    "partner": "the partner station is not used to decide which neighbours are trusted"
+  },
+  "repeated_without": {
+    "Kingston": {
+      "neighbour": "USW00014765"
+    },
+    "Selma": {
+      "target": "AL_Selma_6_SSE"
+    }
+  },
+  "elevations_m": {
+    "OK_Goodwell_2_E": 995.5,
+    "OK_Goodwell_2_SE": 1000.4,
+    "OK_Stillwater_2_W": 271.3,
+    "OK_Stillwater_5_WNW": 270.7,
+    "AL_Selma_13_WNW": 58.8,
+    "AL_Selma_6_SSE": 47.9,
+    "GA_Newton_11_SW": 47.5,
+    "GA_Newton_8_W": 53.6,
+    "MT_Wolf_Point_29_ENE": 635.5,
+    "MT_Wolf_Point_34_NE": 805.6,
+    "NC_Asheville_13_S": 641.0,
+    "NC_Asheville_8_SSW": 655.6,
+    "NE_Lincoln_11_SW": 418.2,
+    "NE_Lincoln_8_ENE": 362.4,
+    "NH_Durham_2_N": 36.3,
+    "NH_Durham_2_SSW": 19.2,
+    "RI_Kingston_1_NW": 35.1,
+    "RI_Kingston_1_W": 32.3
+  },
+  "public_record": {
+    "url": "https://github.com/bdtext/weather-station-time-to-decision",
+    "date": "set by GitHub and Zenodo themselves",
+    "frozen_on": "2026-12-28"
+  }
+}

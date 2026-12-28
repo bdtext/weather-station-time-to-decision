@@ -1,0 +1,41 @@
+72 groups, 72 with at least 3 trusted neighbours
+
+1. Against the old scripts
+ok    healthy: 1440 settings x 7 rates, largest difference 5.0e-11
+ok    one_faulty: 1440 settings x 7 rates, largest difference 5.0e-11
+ok    simple-guess curve equals the settings file
+
+mark  settings file            new code
+1     3.6% and 3.6%            3.6% and 3.6%;  one neighbour wrong: 4.6% (4.6%)
+2     11.4 points              11.4
+3     11.4 against 22.2        11.4 against 22.2 (curve of the other seven); 20.6 with the curve of all eight
+4     99%                      98.6%
+5     3.6% against 50%         3.6% against 49.8%
+6     94/25% and 99/47%        93.7%/24.7% and 98.8%/47.1%  false rejections 4.9%/4.6%  [as in development]
+6     94/25% and 99/47%        93.7%/25.8% and 98.8%/48.2%  false rejections 5.0%/5.0%  [same, exact 5%]
+6     94/25% and 99/47%        92.7%/21.1% and 98.4%/41.1%  false rejections 5.0%/5.0%  [equal weight per group]
+6     94/25% and 99/47%        92.7%/21.1% and 98.4%/41.1%  false rejections 5.0%/5.0%  [final definition]
+7     57% and 75%              57.0% and 75.0%
+ok    value  1: 3.64 rounds to 3.6
+ok    value  2: 3.61 rounds to 3.6
+ok    value  3: 4.62 rounds to 4.6
+ok    value  4: 11.43 rounds to 11.4
+ok    value  5: 22.20 rounds to 22.2
+ok    value  6: 98.61 rounds to 99
+ok    value  7: 57.04 rounds to 57
+ok    value  8: 75.00 rounds to 75
+ok    value  9: 93.73 rounds to 94
+ok    value 10: 24.75 rounds to 25
+ok    value 11: 98.82 rounds to 99
+ok    value 12: 47.14 rounds to 47
+ok    failing groups: 16 of 72 (16 of 72)
+
+2. Known answers
+ok    2 C added to the target's 2026 readings moves every D by exactly 2 C and changes nothing else
+ok    a neighbour that always reads 7 C higher changes nothing
+ok    a neighbour that moved by 1 C between 2024 and 2025 is dropped
+ok    complete day: 4 scattered hours missing is allowed, 5 is not; 3 in a row is allowed, 4 is not
+ok    a location with 2 neighbours: left out of mark 1, waiting in mark 7, not reached in mark 4, and counted
+ok    a file with any other station, which is not in the settings file, is refused
+
+All checks passed.
