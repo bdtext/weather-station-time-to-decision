@@ -1,0 +1,58 @@
+{
+  "study": "How long must a weather station be compared before it can be judged? Second test",
+  "status": "FROZEN on 29 December 2026",
+  "years": {
+    "first_year": 2021,
+    "old_locations": [[2021, 2022, 2023]],
+    "new_locations": [[2021, 2022, 2023], [2022, 2023, 2024], [2023, 2024, 2025], [2024, 2025, 2026]],
+    "meaning": "first past year, second past year, judged year",
+    "station_min_share_of_hours_each_year": 0.8
+  },
+  "neighbours": {
+    "rules": "completeness, distance and stability as in settings.json of the first test",
+    "minimum_trusted": 3,
+    "copy_same_within_C": 0.06,
+    "copy_share_of_common_hours": 0.5,
+    "copy_meaning": "a neighbour that shows the temperature of the tested station in more than half of the common hours of the two past years is the same instrument under a second number and is left out",
+    "suspicious_above_u": 1.0
+  },
+  "reference": {"penalty": 50, "daily_range_min_hours": 18},
+  "guard_band": {"one_sided_level": 0.05, "one_window_is_worth": 0.7},
+  "limit_C": 1.0,
+  "reported_limits_C": [0.5, 0.75, 1.0, 1.5, 2.0],
+  "windows_days": [1, 2, 3, 5, 7, 10, 14, 21, 30, 45],
+  "main_days": 14,
+  "useful_days": 30,
+  "bias_times_limit": [0, 0.25, 0.5, 0.75, 0.9, 0.999, 1.001, 1.1, 1.25, 1.5, 2, 3],
+  "wrong_neighbour_C": 1.5,
+  "high_station_m": 100,
+  "told_chance": {"windows_days": [7, 10, 14, 21, 30, 45], "windows_drawn": 20000, "years_drawn": 1200, "range_percent": [5, 95], "correlation_of_windows": 0.42, "seed": 5},
+  "looks": {
+    "first_day_every_days": 15,
+    "plans": {
+      "one look, 14 days": {"days": [14], "one_sided_level": 0.05},
+      "one look, 30 days": {"days": [30], "one_sided_level": 0.05},
+      "looks after 7, 14 and 30 days, 2.5% guard band": {"days": [7, 14, 30], "one_sided_level": 0.025},
+      "looks after 7, 14 and 30 days": {"days": [7, 14, 30], "one_sided_level": 0.05},
+      "every day from day 7 to day 45": {"days": [7, 45], "every_day": true, "one_sided_level": 0.05}
+    }
+  },
+  "belgian_rule": {"limit_C": {"7": 2.5, "14": 2.0, "30": 2.0}, "height_C_per_m": 0.0065, "most_neighbours": 6},
+  "intervals": {"unit": "location", "method": "bootstrap, percentile", "resamples": 10000, "seed": 20261229},
+  "pass_marks": [
+    {"id": "Main 1", "question": "Are wrong decisions rare?", "days": 14, "rule": "upper end of the 95% interval at most 5%, just inside and just outside the limit"},
+    {"id": "Main 2", "question": "Does it decide more often than the first method with the same guard band?", "days": 14, "rule": "lower end of the gain above 0, for healthy stations accepted and for errors of twice the limit rejected"},
+    {"id": "3", "question": "Is one wrong neighbour harmless?", "days": 14, "rule": "as Main 1, with one neighbour wrong by 1.5 C"},
+    {"id": "4", "question": "Is it useful?", "days": 30, "rule": "lower end above 50%, for healthy stations accepted and for errors of twice the limit rejected"},
+    {"id": "5", "question": "Is the chance of a decision told correctly in advance?", "days": 14, "rule": "average error: upper end at most 15 points"}
+  ],
+  "pass_limits": {"wrong": 0.05, "useful": 0.5, "told_error": 0.15},
+  "definitions": {
+    "wrong_decision": "a station just inside the limit (0.999 times) is rejected, or a station just outside (1.001 times) is accepted; share of the windows that can be judged; waiting is not wrong",
+    "location": "each location counts once: the mean over its stations and judged years",
+    "no_support": "a station with fewer than 3 trusted neighbours has no result in the marks on wrong decisions and told chance, and counts as waiting in the marks on more decisions and usefulness",
+    "bias": "both signs, average"
+  },
+  "checksums_sha256": {"run_test.py": "22603b157f4818ddb236f1ed4fe1bfc5e55178a984792e49b9c32a9b46d3b7c1", "settings.json": "52bfe7dcba377a9da2ebe129e181ed82c31e2a7b4b7ceee72ed1f45d10243eb2", "second_test.py": "667910d86e4f14ce0f3d0dc37f9ba445f392308b9519153e8f8457116440d025", "closed_files.csv": "02a04d16143d5d20353aaf48802555fbbe8bb12149e0a6cd2f5b0fe0b637aff1"},
+  "public_record": {"url": "https://github.com/bdtext/weather-station-time-to-decision", "frozen_on": "2026-12-29"}
+}

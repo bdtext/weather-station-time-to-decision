@@ -1,0 +1,106 @@
+order,location,kind,result
+1,WA_Darrington_21_NNE,old,"5 neighbours, 5 of them from the first test"
+2,TX_Edinburg_17_NNE,old,"5 neighbours, 4 of them from the first test"
+3,MI_Gaylord_9_SSW,old,"5 neighbours, 5 of them from the first test"
+4,UT_Brigham_City_28_WNW,old,"5 neighbours, 4 of them from the first test"
+5,MN_Goodridge_12_NNW,old,"5 neighbours, 5 of them from the first test"
+6,NM_Las_Cruces_20_N,old,"5 neighbours, 4 of them from the first test"
+7,IL_Champaign_9_SW,old,"5 neighbours, 4 of them from the first test"
+8,NE_Harrison_20_SSE,old,"5 neighbours, 4 of them from the first test"
+9,OR_Riley_10_WSW,old,"5 neighbours, 5 of them from the first test"
+10,CO_Cortez_8_SE,old,left out: USCRN data incomplete
+11,CA_Santa_Barbara_11_W,old,"5 neighbours, 3 of them from the first test"
+12,TX_Bronte_11_NNE,old,"5 neighbours, 4 of them from the first test"
+13,OH_Wooster_3_SSE,old,"5 neighbours, 4 of them from the first test"
+14,ME_Limestone_4_NNW,old,"5 neighbours, 5 of them from the first test"
+15,AR_Batesville_8_WNW,old,"5 neighbours, 5 of them from the first test"
+16,WI_Necedah_5_WNW,old,"5 neighbours, 5 of them from the first test"
+17,NV_Mercury_3_SSW,old,"5 neighbours, 5 of them from the first test"
+18,TX_Palestine_6_WNW,old,"5 neighbours, 3 of them from the first test"
+19,NY_Ithaca_13_E,old,"5 neighbours, 5 of them from the first test"
+20,MT_Dillon_18_WSW,old,"5 neighbours, 4 of them from the first test"
+21,SC_McClellanville_7_NE,old,"5 neighbours, 4 of them from the first test"
+22,SD_Aberdeen_35_WNW,old,"5 neighbours, 5 of them from the first test"
+23,AZ_Elgin_5_S,old,"5 neighbours, 5 of them from the first test"
+24,KY_Bowling_Green_21_NNE,old,"5 neighbours, 5 of them from the first test"
+25,AZ_Williams_35_NNW,old,"5 neighbours, 5 of them from the first test"
+26,WY_Lander_11_SSE,old,"5 neighbours, 5 of them from the first test"
+27,MN_Sandstone_6_W,old,"5 neighbours, 5 of them from the first test"
+28,WA_Spokane_17_SSW,old,"5 neighbours, 5 of them from the first test"
+29,NC_Durham_11_W,old,"5 neighbours, 5 of them from the first test"
+30,LA_Monroe_26_N,old,"5 neighbours, 4 of them from the first test"
+31,MO_Chillicothe_22_ENE,old,"5 neighbours, 3 of them from the first test"
+32,TX_Muleshoe_19_S,old,"5 neighbours, 4 of them from the first test"
+33,FL_Titusville_7_E,old,"5 neighbours, 5 of them from the first test"
+34,CO_Boulder_14_W,old,"5 neighbours, 5 of them from the first test"
+35,SD_Sioux_Falls_14_NNE,old,"5 neighbours, 4 of them from the first test"
+36,CA_Yosemite_Village_12_W,old,"5 neighbours, 2 of them from the first test"
+37,PA_Avondale_2_N,old,"5 neighbours, 4 of them from the first test"
+38,CO_Dinosaur_2_E,old,"5 neighbours, 2 of them from the first test"
+39,CA_Fallbrook_5_NE,old,"5 neighbours, 4 of them from the first test"
+40,CA_Redding_12_WNW,old,"3 neighbours, 3 of them from the first test"
+41,KS_Oakley_19_SSW,old,"5 neighbours, 5 of them from the first test"
+42,GA_Brunswick_23_S,old,"5 neighbours, 4 of them from the first test"
+43,TX_Monahans_6_ENE,old,"5 neighbours, 5 of them from the first test"
+44,MS_Holly_Springs_4_N,old,"5 neighbours, 5 of them from the first test"
+45,ID_Murphy_10_W,old,"5 neighbours, 5 of them from the first test"
+46,AL_Gadsden_19_N,old,"5 neighbours, 5 of them from the first test"
+47,ME_Old_Town_2_W,old,"5 neighbours, 5 of them from the first test"
+48,MI_Chatham_1_SE,old,"5 neighbours, 4 of them from the first test"
+49,ND_Northgate_5_ESE,old,"5 neighbours, 5 of them from the first test"
+50,SD_Pierre_24_S,old,"4 neighbours, 4 of them from the first test"
+51,WA_Quinault_4_NE,old,"5 neighbours, 4 of them from the first test"
+52,IL_Shabbona_5_NNE,old,"5 neighbours, 5 of them from the first test"
+53,MO_Salem_10_W,old,"4 neighbours, 4 of them from the first test"
+54,WY_Moose_1_NNE,old,"5 neighbours, 5 of them from the first test"
+55,GA_Watkinsville_5_SSE,old,"5 neighbours, 4 of them from the first test"
+56,ID_Arco_17_SW,old,"5 neighbours, 5 of them from the first test"
+57,NE_Whitman_5_ENE,old,"5 neighbours, 5 of them from the first test"
+58,IA_Des_Moines_17_E,old,"5 neighbours, 5 of them from the first test"
+59,NY_Millbrook_3_W,old,"5 neighbours, 5 of them from the first test"
+60,SC_Blackville_3_W,old,"5 neighbours, 5 of them from the first test"
+61,Selma,old,"6 neighbours, 6 of them from the first test"
+62,Newton,old,"5 neighbours, 5 of them from the first test"
+63,Wolf_Point,old,"6 neighbours, 6 of them from the first test"
+64,Asheville,old,"6 neighbours, 6 of them from the first test"
+65,Lincoln,old,"6 neighbours, 6 of them from the first test"
+66,Durham,old,"6 neighbours, 6 of them from the first test"
+67,Kingston,old,"5 neighbours, 5 of them from the first test"
+1,MT_St._Mary_1_SSW,new,5 neighbours
+2,OR_Coos_Bay_8_SW,new,4 neighbours
+3,LA_Lafayette_13_SE,new,5 neighbours
+4,NV_Baker_5_W,new,skipped: only 2 complete neighbours
+5,FL_Everglades_City_5_NE,new,skipped: only 3 complete neighbours
+6,AZ_Yuma_27_ENE,new,skipped: only 3 complete neighbours
+7,SD_Buffalo_13_ESE,new,skipped: only 3 complete neighbours
+8,WV_Elkins_21_ENE,new,4 neighbours
+9,VA_Cape_Charles_5_ENE,new,5 neighbours
+10,MT_Lewistown_42_WSW,new,skipped: only 3 complete neighbours
+11,UT_Torrey_7_E,new,4 neighbours
+12,CA_Bodega_6_WSW,new,skipped: only 3 complete neighbours
+13,TX_Austin_33_NW,new,5 neighbours
+14,TX_Panther_Junction_2_N,new,skipped: only 3 complete neighbours
+15,MO_Joplin_24_N,new,skipped: only 3 complete neighbours
+16,CO_La_Junta_17_WSW,new,skipped: only 3 complete neighbours
+17,NM_Los_Alamos_13_W,new,skipped: only 3 complete neighbours
+18,TX_Port_Aransas_32_NNE,new,5 neighbours
+19,AL_Fairhope_3_NE,new,5 neighbours
+20,IN_Bedford_5_WNW,new,skipped: only 3 complete neighbours
+21,NV_Denio_52_WSW,new,skipped: only 2 complete neighbours
+22,KS_Manhattan_6_SSW,new,5 neighbours
+23,MS_Newton_5_ENE,new,skipped: only 3 complete neighbours
+24,NM_Socorro_20_N,new,5 neighbours
+25,TN_Crossville_7_NW,new,4 neighbours
+26,KY_Versailles_3_NNW,new,4 neighbours
+27,CO_Montrose_11_ENE,new,4 neighbours
+28,ND_Medora_7_E,new,5 neighbours
+29,OR_Corvallis_10_SSW,new,5 neighbours
+30,VA_Charlottesville_2_SSE,new,5 neighbours
+31,WY_Sundance_8_NNW,new,4 neighbours
+32,FL_Sebring_23_SSE,new,5 neighbours
+33,ND_Jamestown_38_WSW,new,5 neighbours
+34,OR_John_Day_35_WNW,new,skipped: only 0 complete neighbours
+35,CA_Merced_23_WSW,new,4 neighbours
+36,CO_Nunn_7_NNE,new,skipped: only 3 complete neighbours
+37,CA_Stovepipe_Wells_1_SW,new,skipped: only 2 complete neighbours
+38,AZ_Tucson_11_W,new,skipped: only 2 complete neighbours
