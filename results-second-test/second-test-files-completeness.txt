@@ -1,0 +1,95 @@
+new  AL_Fairhope_3_NE: AL_Fairhope_3_NE, 5 neighbours; hours in % 2021: 100, 2022: 100, 2023: 100, 2024: 100, 2025: 93, 2026: 95
+old  AL_Gadsden_19_N: AL_Gadsden_19_N, 5 neighbours; hours in % 2021: 99, 2022: 100, 2023: 100, 2024: 0
+old  Selma: AL_Selma_13_WNW, 6 neighbours; hours in % 2021: 100, 2022: 100, 2023: 100, 2024: 0
+old  Selma: AL_Selma_6_SSE, 6 neighbours; hours in % 2021: 100, 2022: 100, 2023: 100, 2024: 0
+old  AR_Batesville_8_WNW: AR_Batesville_8_WNW, 5 neighbours; hours in % 2021: 100, 2022: 99, 2023: 100, 2024: 0
+old  AZ_Elgin_5_S: AZ_Elgin_5_S, 5 neighbours; hours in % 2021: 99, 2022: 100, 2023: 100, 2024: 0
+old  AZ_Williams_35_NNW: AZ_Williams_35_NNW, 5 neighbours; hours in % 2021: 100, 2022: 100, 2023: 100, 2024: 0
+old  CA_Fallbrook_5_NE: CA_Fallbrook_5_NE, 5 neighbours; hours in % 2021: 100, 2022: 100, 2023: 100, 2024: 0
+new  CA_Merced_23_WSW: CA_Merced_23_WSW, 4 neighbours; hours in % 2021: 93, 2022: 100, 2023: 100, 2024: 100, 2025: 100, 2026: 52
+old  CA_Redding_12_WNW: CA_Redding_12_WNW, 3 neighbours; hours in % 2021: 100, 2022: 100, 2023: 100, 2024: 0
+old  CA_Santa_Barbara_11_W: CA_Santa_Barbara_11_W, 5 neighbours; hours in % 2021: 100, 2022: 96, 2023: 99, 2024: 0
+old  CA_Yosemite_Village_12_W: CA_Yosemite_Village_12_W, 5 neighbours; hours in % 2021: 100, 2022: 100, 2023: 100, 2024: 0
+old  CO_Boulder_14_W: CO_Boulder_14_W, 5 neighbours; hours in % 2021: 100, 2022: 100, 2023: 100, 2024: 0
+old  CO_Dinosaur_2_E: CO_Dinosaur_2_E, 5 neighbours; hours in % 2021: 88, 2022: 100, 2023: 100, 2024: 0
+new  CO_Montrose_11_ENE: CO_Montrose_11_ENE, 4 neighbours; hours in % 2021: 100, 2022: 100, 2023: 100, 2024: 100, 2025: 97, 2026: 100
+new  FL_Sebring_23_SSE: FL_Sebring_23_SSE, 5 neighbours; hours in % 2021: 100, 2022: 100, 2023: 100, 2024: 100, 2025: 100, 2026: 99
+old  FL_Titusville_7_E: FL_Titusville_7_E, 5 neighbours; hours in % 2021: 100, 2022: 91, 2023: 94, 2024: 0
+old  GA_Brunswick_23_S: GA_Brunswick_23_S, 5 neighbours; hours in % 2021: 100, 2022: 100, 2023: 100, 2024: 0
+old  Newton: GA_Newton_11_SW, 5 neighbours; hours in % 2021: 100, 2022: 100, 2023: 100, 2024: 0
+old  Newton: GA_Newton_8_W, 5 neighbours; hours in % 2021: 100, 2022: 96, 2023: 100, 2024: 0
+old  GA_Watkinsville_5_SSE: GA_Watkinsville_5_SSE, 5 neighbours; hours in % 2021: 100, 2022: 100, 2023: 94, 2024: 0
+old  IA_Des_Moines_17_E: IA_Des_Moines_17_E, 5 neighbours; hours in % 2021: 96, 2022: 94, 2023: 98, 2024: 0
+old  ID_Arco_17_SW: ID_Arco_17_SW, 5 neighbours; hours in % 2021: 100, 2022: 100, 2023: 100, 2024: 0
+old  ID_Murphy_10_W: ID_Murphy_10_W, 5 neighbours; hours in % 2021: 100, 2022: 100, 2023: 100, 2024: 0
+old  IL_Champaign_9_SW: IL_Champaign_9_SW, 5 neighbours; hours in % 2021: 100, 2022: 100, 2023: 100, 2024: 0
+old  IL_Shabbona_5_NNE: IL_Shabbona_5_NNE, 5 neighbours; hours in % 2021: 100, 2022: 85, 2023: 100, 2024: 0
+new  KS_Manhattan_6_SSW: KS_Manhattan_6_SSW, 5 neighbours; hours in % 2021: 100, 2022: 100, 2023: 100, 2024: 100, 2025: 100, 2026: 100
+old  KS_Oakley_19_SSW: KS_Oakley_19_SSW, 5 neighbours; hours in % 2021: 100, 2022: 100, 2023: 99, 2024: 0
+old  KY_Bowling_Green_21_NNE: KY_Bowling_Green_21_NNE, 5 neighbours; hours in % 2021: 100, 2022: 100, 2023: 100, 2024: 0
+new  KY_Versailles_3_NNW: KY_Versailles_3_NNW, 4 neighbours; hours in % 2021: 100, 2022: 100, 2023: 100, 2024: 100, 2025: 100, 2026: 100
+new  LA_Lafayette_13_SE: LA_Lafayette_13_SE, 5 neighbours; hours in % 2021: 99, 2022: 100, 2023: 100, 2024: 100, 2025: 100, 2026: 100
+old  LA_Monroe_26_N: LA_Monroe_26_N, 5 neighbours; hours in % 2021: 96, 2022: 100, 2023: 100, 2024: 0
+old  ME_Limestone_4_NNW: ME_Limestone_4_NNW, 5 neighbours; hours in % 2021: 100, 2022: 100, 2023: 100, 2024: 0
+old  ME_Old_Town_2_W: ME_Old_Town_2_W, 5 neighbours; hours in % 2021: 100, 2022: 100, 2023: 98, 2024: 0
+old  MI_Chatham_1_SE: MI_Chatham_1_SE, 5 neighbours; hours in % 2021: 100, 2022: 100, 2023: 100, 2024: 0
+old  MI_Gaylord_9_SSW: MI_Gaylord_9_SSW, 5 neighbours; hours in % 2021: 100, 2022: 100, 2023: 100, 2024: 0
+old  MN_Goodridge_12_NNW: MN_Goodridge_12_NNW, 5 neighbours; hours in % 2021: 100, 2022: 99, 2023: 100, 2024: 0
+old  MN_Sandstone_6_W: MN_Sandstone_6_W, 5 neighbours; hours in % 2021: 80, 2022: 100, 2023: 96, 2024: 0
+old  MO_Chillicothe_22_ENE: MO_Chillicothe_22_ENE, 5 neighbours; hours in % 2021: 100, 2022: 100, 2023: 100, 2024: 0
+old  MO_Salem_10_W: MO_Salem_10_W, 4 neighbours; hours in % 2021: 100, 2022: 100, 2023: 99, 2024: 0
+old  MS_Holly_Springs_4_N: MS_Holly_Springs_4_N, 5 neighbours; hours in % 2021: 100, 2022: 100, 2023: 100, 2024: 0
+old  MT_Dillon_18_WSW: MT_Dillon_18_WSW, 5 neighbours; hours in % 2021: 100, 2022: 100, 2023: 100, 2024: 0
+new  MT_St._Mary_1_SSW: MT_St._Mary_1_SSW, 5 neighbours; hours in % 2021: 100, 2022: 100, 2023: 100, 2024: 100, 2025: 100, 2026: 80
+old  Wolf_Point: MT_Wolf_Point_29_ENE, 6 neighbours; hours in % 2021: 100, 2022: 100, 2023: 98, 2024: 0
+old  Wolf_Point: MT_Wolf_Point_34_NE, 6 neighbours; hours in % 2021: 100, 2022: 100, 2023: 100, 2024: 0
+old  Asheville: NC_Asheville_13_S, 6 neighbours; hours in % 2021: 100, 2022: 100, 2023: 100, 2024: 0
+old  Asheville: NC_Asheville_8_SSW, 6 neighbours; hours in % 2021: 100, 2022: 100, 2023: 100, 2024: 0
+old  NC_Durham_11_W: NC_Durham_11_W, 5 neighbours; hours in % 2021: 93, 2022: 100, 2023: 100, 2024: 0
+new  ND_Jamestown_38_WSW: ND_Jamestown_38_WSW, 5 neighbours; hours in % 2021: 100, 2022: 83, 2023: 100, 2024: 100, 2025: 100, 2026: 100
+new  ND_Medora_7_E: ND_Medora_7_E, 5 neighbours; hours in % 2021: 100, 2022: 100, 2023: 100, 2024: 99, 2025: 100, 2026: 100
+old  ND_Northgate_5_ESE: ND_Northgate_5_ESE, 5 neighbours; hours in % 2021: 100, 2022: 98, 2023: 100, 2024: 0
+old  NE_Harrison_20_SSE: NE_Harrison_20_SSE, 5 neighbours; hours in % 2021: 100, 2022: 100, 2023: 100, 2024: 0
+old  Lincoln: NE_Lincoln_11_SW, 6 neighbours; hours in % 2021: 100, 2022: 100, 2023: 100, 2024: 0
+old  Lincoln: NE_Lincoln_8_ENE, 6 neighbours; hours in % 2021: 96, 2022: 100, 2023: 100, 2024: 0
+old  NE_Whitman_5_ENE: NE_Whitman_5_ENE, 5 neighbours; hours in % 2021: 100, 2022: 100, 2023: 100, 2024: 0
+old  Durham: NH_Durham_2_N, 6 neighbours; hours in % 2021: 99, 2022: 100, 2023: 100, 2024: 0
+old  Durham: NH_Durham_2_SSW, 6 neighbours; hours in % 2021: 100, 2022: 100, 2023: 100, 2024: 0
+old  NM_Las_Cruces_20_N: NM_Las_Cruces_20_N, 5 neighbours; hours in % 2021: 100, 2022: 100, 2023: 100, 2024: 0
+new  NM_Socorro_20_N: NM_Socorro_20_N, 5 neighbours; hours in % 2021: 100, 2022: 88, 2023: 97, 2024: 100, 2025: 100, 2026: 100
+old  NV_Mercury_3_SSW: NV_Mercury_3_SSW, 5 neighbours; hours in % 2021: 100, 2022: 98, 2023: 100, 2024: 0
+old  NY_Ithaca_13_E: NY_Ithaca_13_E, 5 neighbours; hours in % 2021: 100, 2022: 100, 2023: 100, 2024: 0
+old  NY_Millbrook_3_W: NY_Millbrook_3_W, 5 neighbours; hours in % 2021: 100, 2022: 100, 2023: 100, 2024: 0
+old  OH_Wooster_3_SSE: OH_Wooster_3_SSE, 5 neighbours; hours in % 2021: 100, 2022: 100, 2023: 100, 2024: 0
+new  OR_Coos_Bay_8_SW: OR_Coos_Bay_8_SW, 4 neighbours; hours in % 2021: 80, 2022: 88, 2023: 95, 2024: 100, 2025: 52, 2026: 99
+new  OR_Corvallis_10_SSW: OR_Corvallis_10_SSW, 5 neighbours; hours in % 2021: 100, 2022: 100, 2023: 96, 2024: 13, 2025: 100, 2026: 100
+old  OR_Riley_10_WSW: OR_Riley_10_WSW, 5 neighbours; hours in % 2021: 100, 2022: 100, 2023: 100, 2024: 0
+old  PA_Avondale_2_N: PA_Avondale_2_N, 5 neighbours; hours in % 2021: 94, 2022: 81, 2023: 100, 2024: 0
+old  Kingston: RI_Kingston_1_NW, 5 neighbours; hours in % 2021: 100, 2022: 98, 2023: 98, 2024: 0
+old  Kingston: RI_Kingston_1_W, 5 neighbours; hours in % 2021: 100, 2022: 90, 2023: 91, 2024: 0
+old  SC_Blackville_3_W: SC_Blackville_3_W, 5 neighbours; hours in % 2021: 96, 2022: 100, 2023: 100, 2024: 0
+old  SC_McClellanville_7_NE: SC_McClellanville_7_NE, 5 neighbours; hours in % 2021: 100, 2022: 100, 2023: 100, 2024: 0
+old  SD_Aberdeen_35_WNW: SD_Aberdeen_35_WNW, 5 neighbours; hours in % 2021: 100, 2022: 100, 2023: 100, 2024: 0
+old  SD_Pierre_24_S: SD_Pierre_24_S, 4 neighbours; hours in % 2021: 100, 2022: 100, 2023: 100, 2024: 0
+old  SD_Sioux_Falls_14_NNE: SD_Sioux_Falls_14_NNE, 5 neighbours; hours in % 2021: 100, 2022: 100, 2023: 100, 2024: 0
+new  TN_Crossville_7_NW: TN_Crossville_7_NW, 4 neighbours; hours in % 2021: 100, 2022: 100, 2023: 100, 2024: 99, 2025: 99, 2026: 99
+new  TX_Austin_33_NW: TX_Austin_33_NW, 5 neighbours; hours in % 2021: 100, 2022: 100, 2023: 100, 2024: 100, 2025: 100, 2026: 72
+old  TX_Bronte_11_NNE: TX_Bronte_11_NNE, 5 neighbours; hours in % 2021: 100, 2022: 100, 2023: 100, 2024: 0
+old  TX_Edinburg_17_NNE: TX_Edinburg_17_NNE, 5 neighbours; hours in % 2021: 91, 2022: 100, 2023: 100, 2024: 0
+old  TX_Monahans_6_ENE: TX_Monahans_6_ENE, 5 neighbours; hours in % 2021: 100, 2022: 100, 2023: 100, 2024: 0
+old  TX_Muleshoe_19_S: TX_Muleshoe_19_S, 5 neighbours; hours in % 2021: 100, 2022: 99, 2023: 100, 2024: 0
+old  TX_Palestine_6_WNW: TX_Palestine_6_WNW, 5 neighbours; hours in % 2021: 100, 2022: 100, 2023: 100, 2024: 0
+new  TX_Port_Aransas_32_NNE: TX_Port_Aransas_32_NNE, 5 neighbours; hours in % 2021: 97, 2022: 97, 2023: 95, 2024: 100, 2025: 100, 2026: 100
+old  UT_Brigham_City_28_WNW: UT_Brigham_City_28_WNW, 5 neighbours; hours in % 2021: 100, 2022: 100, 2023: 100, 2024: 0
+new  UT_Torrey_7_E: UT_Torrey_7_E, 4 neighbours; hours in % 2021: 100, 2022: 100, 2023: 100, 2024: 100, 2025: 100, 2026: 100
+new  VA_Cape_Charles_5_ENE: VA_Cape_Charles_5_ENE, 5 neighbours; hours in % 2021: 100, 2022: 100, 2023: 100, 2024: 100, 2025: 100, 2026: 100
+new  VA_Charlottesville_2_SSE: VA_Charlottesville_2_SSE, 5 neighbours; hours in % 2021: 100, 2022: 100, 2023: 100, 2024: 100, 2025: 100, 2026: 100
+old  WA_Darrington_21_NNE: WA_Darrington_21_NNE, 5 neighbours; hours in % 2021: 93, 2022: 100, 2023: 100, 2024: 0
+old  WA_Quinault_4_NE: WA_Quinault_4_NE, 5 neighbours; hours in % 2021: 97, 2022: 100, 2023: 97
+old  WA_Spokane_17_SSW: WA_Spokane_17_SSW, 5 neighbours; hours in % 2021: 100, 2022: 100, 2023: 100, 2024: 0
+old  WI_Necedah_5_WNW: WI_Necedah_5_WNW, 5 neighbours; hours in % 2021: 100, 2022: 98, 2023: 97, 2024: 0
+new  WV_Elkins_21_ENE: WV_Elkins_21_ENE, 4 neighbours; hours in % 2021: 100, 2022: 100, 2023: 100, 2024: 98, 2025: 94, 2026: 100
+old  WY_Lander_11_SSE: WY_Lander_11_SSE, 5 neighbours; hours in % 2021: 100, 2022: 100, 2023: 100, 2024: 0
+old  WY_Moose_1_NNE: WY_Moose_1_NNE, 5 neighbours; hours in % 2021: 100, 2022: 100, 2023: 100, 2024: 0
+new  WY_Sundance_8_NNW: WY_Sundance_8_NNW, 4 neighbours; hours in % 2021: 100, 2022: 100, 2023: 100, 2024: 100, 2025: 100, 2026: 100
+All files are the published ones. Locations: 87.

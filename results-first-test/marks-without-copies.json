@@ -1,0 +1,234 @@
+{
+ "marks": [
+  {
+   "id": 1,
+   "just_inside": {
+    "value": 0.013140319241301008,
+    "low": 0.008305575035063115,
+    "high": 0.018648150003339345,
+    "locations": 62
+   },
+   "just_outside": {
+    "value": 0.008238788152006946,
+    "low": 0.004032258064516129,
+    "high": 0.013418084844386561,
+    "locations": 62
+   },
+   "passed": true
+  },
+  {
+   "id": 2,
+   "error": {
+    "value": 0.049651647828422026,
+    "low": 0.03437851808362216,
+    "high": 0.06705686963920529,
+    "locations": 62
+   },
+   "passed": true
+  },
+  {
+   "id": 3,
+   "error": {
+    "value": 0.049651647828422026,
+    "low": 0.03437851808362216,
+    "high": 0.06705686963920529,
+    "locations": 62
+   },
+   "simple_guess": {
+    "value": 0.31495673192654294,
+    "low": 0.2835646738242832,
+    "high": 0.3454599787702652,
+    "locations": 62
+   },
+   "difference": {
+    "value": -0.265305084098121,
+    "low": -0.3074855002078173,
+    "high": -0.22111048375453696,
+    "locations": 62
+   },
+   "passed": true
+  },
+  {
+   "id": 4,
+   "not_reached": {
+    "value": 1.0,
+    "low": 1.0,
+    "high": 1.0,
+    "locations": 67
+   },
+   "locations_with_a_result_only": {
+    "value": 1.0,
+    "low": 1.0,
+    "high": 1.0,
+    "locations": 62
+   },
+   "passed": true
+  },
+  {
+   "id": 5,
+   "just_inside": {
+    "value": -0.4905277416015495,
+    "low": -0.49710424075836507,
+    "high": -0.4836330394710479,
+    "locations": 62,
+    "ours": 0.013140319241301008,
+    "simple": 0.5036680608428505
+   },
+   "just_outside": {
+    "value": -0.4857410004675082,
+    "low": -0.4914316603219129,
+    "high": -0.4795013315634809,
+    "locations": 62,
+    "ours": 0.008238788152006946,
+    "simple": 0.49397978861951514
+   },
+   "passed": true
+  },
+  {
+   "id": 6,
+   "cut_off": 1.927489665933443,
+   "cut_off_baseline": 0.03987730061349693,
+   "false_rejections": 0.05,
+   "false_rejections_baseline": 0.05,
+   "locations": 62,
+   "1.5 C": {
+    "ours": 0.816123243329222,
+    "baseline": 0.25999240518899813,
+    "value": 0.5561308381402239,
+    "low": 0.48883670321491085,
+    "high": 0.6167584536847012
+   },
+   "2 C": {
+    "ours": 0.8925639066987259,
+    "baseline": 0.42913855685849744,
+    "value": 0.46342534984022843,
+    "low": 0.38392367979981273,
+    "high": 0.5386772517524263
+   },
+   "passed": true
+  },
+  {
+   "id": 7,
+   "healthy_accepted": {
+    "value": 0.2829850746268657,
+    "low": 0.2071641791044776,
+    "high": 0.3611940298507463,
+    "locations": 67,
+    "locations_with_a_result_only": {
+     "value": 0.30580645161290326,
+     "low": 0.22612903225806458,
+     "high": 0.3871048387096773,
+     "locations": 62
+    }
+   },
+   "bias_2C_rejected": {
+    "value": 0.47313432835820896,
+    "low": 0.40178731343283586,
+    "high": 0.5410485074626865,
+    "locations": 67,
+    "locations_with_a_result_only": {
+     "value": 0.5112903225806451,
+     "low": 0.44274193548387103,
+     "high": 0.5788709677419355,
+     "locations": 62
+    }
+   },
+   "passed": false
+  }
+ ],
+ "beside": {
+  "locations": {
+   "all": 67,
+   "without_a_result_for_any_station": 5,
+   "stations_with_fewer_than_3_trusted": [
+    "CA_Redding_12_WNW",
+    "SD_Aberdeen_35_WNW",
+    "WA_Quinault_4_NE",
+    "CA_Fallbrook_5_NE",
+    "CA_Yosemite_Village_12_W"
+   ],
+   "trusted_neighbours": {
+    "1": 3,
+    "2": 2,
+    "3": 13,
+    "4": 27,
+    "5": 25,
+    "6": 4
+   },
+   "share_of_windows_judged_14_days": 0.937391304347826
+  },
+  "failing_locations": {
+   "failing": 1,
+   "of": 62,
+   "share": 0.016129032258064516,
+   "low": 0.00040826837745732233,
+   "high": 0.0866210122069196,
+   "one_sided_95_limit": 0.07424215898301666,
+   "names": [
+    "IL_Champaign_9_SW"
+   ]
+  },
+  "rank_correlation_of_u14": {
+   "mean_km": {
+    "value": 0.3905970637858528,
+    "low": 0.14380476260014,
+    "high": 0.6032488876165556,
+    "locations": 62
+   },
+   "mean_height_difference_m": {
+    "value": 0.6509279544710533,
+    "low": 0.45862936169612983,
+    "high": 0.7957575167129738,
+    "locations": 62
+   },
+   "trusted": {
+    "value": -0.05250912478285846,
+    "low": -0.2975627513517603,
+    "high": 0.21100786163470425,
+    "locations": 62
+   }
+  },
+  "mdsva_published_same_false_rate": {
+   "cut_off": 1.927489665933443,
+   "cut_off_baseline": 0.047619047619047616,
+   "false_rejections": 0.05,
+   "false_rejections_baseline": 0.05,
+   "locations": 62,
+   "1.5 C": {
+    "ours": 0.816123243329222,
+    "baseline": 0.053459400070397005,
+    "value": 0.7626638432588251,
+    "low": 0.6969465362323823,
+    "high": 0.8278683687929935
+   },
+   "2 C": {
+    "ours": 0.8925639066987259,
+    "baseline": 0.05297965829339706,
+    "value": 0.8395842484053289,
+    "low": 0.7797393261290387,
+    "high": 0.8933142418139931
+   }
+  },
+  "mark_6_whole_windows_only": {
+   "cut_off": 1.927489665933443,
+   "cut_off_baseline": 0.03987730061349693,
+   "false_rejections": 0.0494306418219449,
+   "false_rejections_baseline": 0.049944065985439434,
+   "locations": 62,
+   "1.5 C": {
+    "ours": 0.816123243329222,
+    "baseline": 0.25999240518899813,
+    "value": 0.5561308381402239,
+    "low": 0.4912178522217176,
+    "high": 0.6195609080994906
+   },
+   "2 C": {
+    "ours": 0.8925639066987259,
+    "baseline": 0.42913855685849744,
+    "value": 0.46342534984022843,
+    "low": 0.386277104160292,
+    "high": 0.540093568093619
+   }
+  }
+ }
+}

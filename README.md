@@ -9,6 +9,21 @@ Code, settings and rules of two tests. Each test had its rules and pass marks fi
 
 A correction of the first test is in `correction-first-test.md`. At 8 locations, one neighbour was the tested station itself. No answer to a pass mark changes.
 
+## Results
+
+Each test ran once with the public code. The first author repeated both on a second computer and got the same marks.
+
+| | First test | Second test |
+| --- | --- | --- |
+| Run | 29 December 2026, commit `d389f05` | 29 December 2026, commit `05c6cb0` |
+| Pass marks | 1 to 6 met, 7 (useful) not met | all five met |
+| Wrong decisions, 14 days, just inside and just outside ±1 °C | 1.2% and 0.8% | 3.5% and 2.6% |
+| Healthy stations accepted, 14 days | 32.2% (without the copies 28.3%) | 52.3% |
+| Errors of 2 °C rejected, 14 days | 50.8% (without the copies 47.3%) | 70.0% |
+| Folder | `results-first-test` | `results-second-test` |
+
+At the 21 new locations alone, the second test accepted 48.4% of the healthy 30-day windows (95% interval 34.7 to 62.3%), against 59.5% (52.1 to 66.7%) for all 87 locations. In 16 of the 76 station-years at the new locations, fewer than 3 neighbours could be trusted. The pass mark holds for all locations together.
+
 ## Files of the first test (frozen, not changed)
 
 | File | What it is |
@@ -40,6 +55,18 @@ A correction of the first test is in `correction-first-test.md`. At 8 locations,
 | --- | --- |
 | `correction-first-test.md` | What went wrong, and both results side by side |
 | `correction_first_test.py` | Repeats the first test without the 8 copies |
+
+## Files of the results
+
+| File | What it is |
+| --- | --- |
+| `report.md`, `marks.json` | The official result |
+| `marks-second-computer.json` | The marks from the repeat on the second computer |
+| `tables.zip` | All result tables |
+| `report-without-copies.md`, `marks-without-copies.json`, `tables-without-copies.zip` | First test without the 8 copies |
+| `stations.csv`, `told.csv` | Second test: every station and judged year, and its told chance |
+| `second-test-files-completeness.txt` | Share of hours of every station of the second test |
+| `independent-check` | Second test: a separately written calculation and its comparison with the official result |
 
 ## Use
 

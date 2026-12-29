@@ -1,0 +1,30 @@
+Official test run, once
+start 2026-12-29 01:25:24 UTC
+code: https://github.com/bdtext/weather-station-time-to-decision commit d389f054afc2710d15ac58dcbdf6d8e521535dbc
+Python 3.13.18 numpy 2.5.3 pandas 3.0.5 scipy 1.18.1
+22603b157f4818ddb236f1ed4fe1bfc5e55178a984792e49b9c32a9b46d3b7c1  run_test.py
+52bfe7dcba377a9da2ebe129e181ed82c31e2a7b4b7ceee72ed1f45d10243eb2  settings.json
+45a7711b997b3131b14feabacd0cfbb6372ec6ed86ce23d0fdaea24ec6399134  noaa_test_data_for_chat.zip
+3f96abda804bdbd78e4453ac75095472296faf18b291f457c5ccaee9fbfb92ab  noaa_wide_test_part1.zip
+008ce327b8248a9fcccdf0cc15245e937e530a0e35147c17edff70a0eb719a44  noaa_wide_test_part2.zip
+109a6c300aad25a65dadbca2c12342554654326a1ffd49ab2d92ded81aaf00cf  noaa_wide_test_part3.zip
+3e18dccef0a2f162141f5843305e694526e514e0c61079bcd54e2c9063f02d32  noaa_wide_test_part4.zip
+# Test on the 67 locations
+
+Made 2026-12-29 09:26. Locations: 67. Without a result: 3.
+
+| Mark | Question | Result (95% interval) | Pass mark met |
+| --- | --- | --- | --- |
+| 1 | Are wrong decisions rare? | just inside 1.2% (0.8% to 1.7%); just outside 0.8% (0.4% to 1.3%) | yes |
+| 2 | Is the chance of a decision predictable? | average error 5.1% (3.6% to 6.9%) | yes |
+| 3 | Is the prediction better than a simple guess? | 5.1% against 31.1%; difference -26.0% (-30.3% to -21.6%) | yes |
+| 4 | Is 0.5 C beyond these references? | not reached at 100.0% (100.0% to 100.0%) of locations | yes |
+| 5 | Does the method beat simple acceptance? | just inside 1.2% against 50.6%; just outside 0.8% against 49.3% | yes |
+| 6 | Does the method beat fixed-threshold MDSVA? | 1.5 C: 81% against 26%; difference 54.7% (47.3% to 61.0%). 2 C: 88% against 43%; difference 44.8% (36.9% to 52.6%) | yes |
+| 7 | Is the method useful? | healthy accepted 32.2% (24.2% to 40.4%); 2 C rejected 50.8% (43.5% to 57.7%) | NO |
+
+Failing locations: 1 of 64 (0.0% to 8.4%).
+
+
+exit 0
+end 2026-12-29 01:27:05 UTC
