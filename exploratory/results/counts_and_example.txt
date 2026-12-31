@@ -1,0 +1,29 @@
+Y  87 locations; number that reaches the level within 7, 10, 14, 21, 30, 45 days
+  Y accept healthy, 50%: predicted [39, 49, 53, 61, 64, 68], observed [39, 43, 52, 56, 61, 66]
+  Y accept healthy, 80%: predicted [19, 27, 30, 36, 39, 41], observed [21, 27, 29, 35, 39, 42]
+  Y accept healthy, 90%: predicted [12, 17, 23, 25, 29, 33], observed [11, 16, 23, 26, 31, 31]
+  Y reject 2 C, 50%: predicted [68, 72, 74, 80, 81, 81], observed [64, 70, 74, 79, 79, 80]
+  Y reject 2 C, 80%: predicted [36, 37, 45, 51, 54, 57], observed [34, 39, 42, 46, 48, 55]
+  Y reject 2 C, 90%: predicted [19, 27, 30, 36, 39, 41], observed [20, 26, 29, 35, 39, 42]
+  Y accept healthy, 50% within 14 days: prediction and observation agree at 78 locations, only predicted 5, only observed 4
+  Y accept healthy, 50% within 45 days: prediction and observation agree at 81 locations, only predicted 4, only observed 2
+
+Z  measurement capability index T / (2 u) for a tolerance of 1 C, mean u of every location
+  Z 14 d: median u 0.314 C, index at the median location 1.59; index at least 3 at 7 locations, below 1 at 14
+  Z 30 d: median u 0.260 C, index at the median location 1.92; index at least 3 at 17 locations, below 1 at 7
+  Z 45 d: median u 0.234 C, index at the median location 2.14; index at least 3 at 21 locations, below 1 at 6
+
+E  example: MS_Holly_Springs_4_N, judged year 2023; u after 14 days 0.314 C, median of the locations 0.314 C
+  E trusted neighbors 5, mean distance 51 km, height above them 40 m
+  E 7 d: u 0.357 C, predicted chance to accept 63.0%, observed 50.0%
+  E 10 d: u 0.333 C, predicted chance to accept 69.8%, observed 66.7%
+  E 14 d: u 0.314 C, predicted chance to accept 75.1%, observed 69.2%
+  E 21 d: u 0.295 C, predicted chance to accept 80.5%, observed 70.6%
+  E 30 d: u 0.275 C, predicted chance to accept 84.4%, observed 75.0%
+  E 45 d: u 0.272 C, predicted chance to accept 79.6%, observed 62.5%
+  E required chance 50%: shortest comparison 7 days
+  E required chance 80%: shortest comparison 21 days
+  E required chance 90%: no comparison time is enough
+  E 21 d: 17 past windows, factor 1.797, guard band 0.530 C, accept up to 0.470 C, reject from 1.530 C
+  E first window, 2023-01-01 to 2023-01-21: D -0.266 C, suspicious neighbors 0, answer of the guard band accept
+  E accepted in the whole year: 12 of 17 windows; |D| within the limit for acceptance in 14

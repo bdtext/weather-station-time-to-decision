@@ -12,6 +12,7 @@ Made after the second test. They change no rule, no setting and no official resu
 | `textbook_and_advice.py` | K textbook formulas for the uncertainty in place of Eq. (4), L the advised comparison time, M answers and warnings by size of the error, N single numbers of Sections 5.2 and 5.3 | Sections 5.2 to 5.6 and 7.1, Tables 5, S6, S8 and S9 | the check of the neighbors in part K: second test; everything else: none |
 | `risks_and_regions.py` | O the pass marks if states or regions are drawn for the intervals, P the predicted chance by size, with the locations without support, and in the first test, Q the guard band by comparison time, R how often the check of the neighbors acts, S other stated risks than 5%, T what the method answered where the plain comparison shows a change, U neighbors that report whole degrees C, V Camilla day by day | Sections 3.7, 3.8, 5.1 to 5.4, 5.7, 6.1, 6.2 and S8, Table S13 | O to R none, S to V second test |
 | `handbook_rule.py` | The number of samples that a handbook of 1989 asks for two weather instruments side by side, applied to neighbors: W for the stations of the second test, X for Oklahoma, as the rules of the first test announce (`settings.md`) | Sections 5.5 and S4 | W second test, X Oklahoma |
+| `counts_and_example.py` | Y locations that reach a chance of 50, 80 or 90% of a decision, by the predicted chance and by the observed share, Z the measurement capability index of JCGM 106, E the four steps of the method at one station (Holly Springs, Mississippi) | Sections 3.8, 5.3 and 7.1, Table 7 | none |
 | `sensitivity.py` | Other settings, one at a time | Table S7 | second test |
 | `seasons.py` | Wrong decisions by season | Section 5.2 | second test |
 | `airport_stations.py` | Every neighbor judged as if it were the tested station | Section 5.7, Table S10 | second test |
@@ -26,6 +27,7 @@ Made after the second test. They change no rule, no setting and no official resu
 
 ```
 python exploratory/numbers_in_the_text.py
+python exploratory/counts_and_example.py
 python exploratory/later_checks.py
 python exploratory/later_checks.py KEEP_CLOSED_*.zip
 python exploratory/textbook_and_advice.py
