@@ -1,0 +1,234 @@
+{
+ "marks": [
+  {
+   "id": 1,
+   "just_inside": {
+    "value": 0.01260105491471951,
+    "low": 0.008106858383449997,
+    "high": 0.01779059449866903,
+    "locations": 63
+   },
+   "just_outside": {
+    "value": 0.007777325906207893,
+    "low": 0.0038891764435242697,
+    "high": 0.012594995727759703,
+    "locations": 63
+   },
+   "passed": true
+  },
+  {
+   "id": 2,
+   "error": {
+    "value": 0.05229830117356024,
+    "low": 0.036829707270134786,
+    "high": 0.06954894213605706,
+    "locations": 63
+   },
+   "passed": true
+  },
+  {
+   "id": 3,
+   "error": {
+    "value": 0.05229830117356024,
+    "low": 0.036829707270134786,
+    "high": 0.06954894213605706,
+    "locations": 63
+   },
+   "simple_guess": {
+    "value": 0.30923748139481483,
+    "low": 0.276922965226116,
+    "high": 0.3398493720398064,
+    "locations": 63
+   },
+   "difference": {
+    "value": -0.2569391802212546,
+    "low": -0.29920628202318483,
+    "high": -0.21216932430292715,
+    "locations": 63
+   },
+   "passed": true
+  },
+  {
+   "id": 4,
+   "not_reached": {
+    "value": 1.0,
+    "low": 1.0,
+    "high": 1.0,
+    "locations": 67
+   },
+   "locations_with_a_result_only": {
+    "value": 1.0,
+    "low": 1.0,
+    "high": 1.0,
+    "locations": 63
+   },
+   "passed": true
+  },
+  {
+   "id": 5,
+   "just_inside": {
+    "value": -0.49315825363962007,
+    "low": -0.5005146200992474,
+    "high": -0.48595495867429095,
+    "locations": 63,
+    "ours": 0.012601054914719509,
+    "simple": 0.5057593085543396
+   },
+   "just_outside": {
+    "value": -0.4851406142167012,
+    "low": -0.49116488382792733,
+    "high": -0.4782739122218936,
+    "locations": 63,
+    "ours": 0.007777325906207893,
+    "simple": 0.492917940122909
+   },
+   "passed": true
+  },
+  {
+   "id": 6,
+   "cut_off": 1.9190084863650523,
+   "cut_off_baseline": 0.03880597014925373,
+   "false_rejections": 0.05,
+   "false_rejections_baseline": 0.05,
+   "locations": 63,
+   "1.5 C": {
+    "ours": 0.8140816045462188,
+    "baseline": 0.27080553199846197,
+    "value": 0.5432760725477568,
+    "low": 0.46939922074517887,
+    "high": 0.6087360855529165
+   },
+   "2 C": {
+    "ours": 0.8807110404548312,
+    "baseline": 0.437956867349926,
+    "value": 0.44275417310490517,
+    "low": 0.36404380728450164,
+    "high": 0.5221151423258171
+   },
+   "passed": true
+  },
+  {
+   "id": 7,
+   "healthy_accepted": {
+    "value": 0.3217910447761194,
+    "low": 0.2417910447761194,
+    "high": 0.4038880597014925,
+    "locations": 67,
+    "locations_with_a_result_only": {
+     "value": 0.3422222222222222,
+     "low": 0.260952380952381,
+     "high": 0.4273015873015874,
+     "locations": 63
+    }
+   },
+   "bias_2C_rejected": {
+    "value": 0.5026865671641793,
+    "low": 0.42880597014925387,
+    "high": 0.5734328358208954,
+    "locations": 67,
+    "locations_with_a_result_only": {
+     "value": 0.5346031746031747,
+     "low": 0.46507539682539684,
+     "high": 0.6042896825396825,
+     "locations": 63
+    }
+   },
+   "passed": false
+  }
+ ],
+ "beside": {
+  "locations": {
+   "all": 67,
+   "without_a_result_for_any_station": 4,
+   "stations_with_fewer_than_3_trusted": [
+    "CA_Redding_12_WNW",
+    "SD_Aberdeen_35_WNW",
+    "WA_Quinault_4_NE",
+    "RI_Kingston_1_NW",
+    "RI_Kingston_1_W"
+   ],
+   "trusted_neighbours": {
+    "1": 1,
+    "2": 4,
+    "3": 11,
+    "4": 24,
+    "5": 30,
+    "6": 4
+   },
+   "share_of_windows_judged_14_days": 0.9373913043478261
+  },
+  "failing_locations": {
+   "failing": 1,
+   "of": 63,
+   "share": 0.015873015873015872,
+   "low": 0.0004017892290848871,
+   "high": 0.08529570929926301,
+   "one_sided_95_limit": 0.07309861726047191,
+   "names": [
+    "IL_Champaign_9_SW"
+   ]
+  },
+  "rank_correlation_of_u14": {
+   "mean_km": {
+    "value": 0.4668298771121352,
+    "low": 0.24275687911326208,
+    "high": 0.6496043640975947,
+    "locations": 63
+   },
+   "mean_height_difference_m": {
+    "value": 0.6915322580645161,
+    "low": 0.5126239393588455,
+    "high": 0.8162777011306062,
+    "locations": 63
+   },
+   "trusted": {
+    "value": -0.030951300727543426,
+    "low": -0.2924121259701886,
+    "high": 0.2567616748455063,
+    "locations": 63
+   }
+  },
+  "mdsva_published_same_false_rate": {
+   "cut_off": 1.9190084863650523,
+   "cut_off_baseline": 0.041666666666666664,
+   "false_rejections": 0.05,
+   "false_rejections_baseline": 0.05,
+   "locations": 63,
+   "1.5 C": {
+    "ours": 0.8140816045462188,
+    "baseline": 0.055585316043563704,
+    "value": 0.7584962885026552,
+    "low": 0.690102551198777,
+    "high": 0.8278559780446635
+   },
+   "2 C": {
+    "ours": 0.8807110404548312,
+    "baseline": 0.05617206648962856,
+    "value": 0.8245389739652026,
+    "low": 0.7629766819291334,
+    "high": 0.8852235052797885
+   }
+  },
+  "mark_6_whole_windows_only": {
+   "cut_off": 1.9190084863650523,
+   "cut_off_baseline": 0.03880597014925373,
+   "false_rejections": 0.049968779782443074,
+   "false_rejections_baseline": 0.04924578527062884,
+   "locations": 63,
+   "1.5 C": {
+    "ours": 0.8140816045462188,
+    "baseline": 0.26826962160405443,
+    "value": 0.5458119829421644,
+    "low": 0.4716739428259215,
+    "high": 0.6112113379549626
+   },
+   "2 C": {
+    "ours": 0.8807110404548312,
+    "baseline": 0.43586853823656413,
+    "value": 0.44484250221826704,
+    "low": 0.36528023928869957,
+    "high": 0.5244561352700261
+   }
+  }
+ }
+}

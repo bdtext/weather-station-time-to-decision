@@ -7,7 +7,10 @@ Code, settings and rules of two tests. Each test had its rules and pass marks fi
 | First | `settings.md` | 28 December 2026 | 67 locations, judged in 2026 |
 | Second | `second-test-rules.md` | 29 December 2026 | Old locations judged in 2023, new locations judged in 2023 to 2026 |
 
-A correction of the first test is in `correction-first-test.md`. At 8 locations, one neighbour was the tested station itself. No answer to a pass mark changes.
+Each test has a correction. No answer to a pass mark changes.
+
+- First test (`correction-first-test.md`): at 8 locations, one neighbour was the tested station itself.
+- Second test (`correction-second-test.md`): the code did not count the gaps of the tested station as missing hours, as the rules say.
 
 ## Results
 
@@ -49,12 +52,15 @@ At the 21 new locations alone, the second test accepted 48.4% of the healthy 30-
 | `closed_new_locations_2024_2026.csv` | Share of hours of the new locations in 2024 to 2026 |
 | `open-data-judged-2026.md`, `open-data-judged-2024.md` | Results of the same code on the data of the first test (development, not a test) |
 
-## Correction of the first test
+## Corrections
+
+Made after the tests. The official results stay as they are.
 
 | File | What it is |
 | --- | --- |
-| `correction-first-test.md` | What went wrong, and both results side by side |
+| `correction-first-test.md`, `correction-second-test.md` | What went wrong, and both results side by side |
 | `correction_first_test.py` | Repeats the first test without the 8 copies |
+| `correction_second_test.py` | Repeats the second test with all gaps counted as missing hours |
 
 ## Files of the results
 
@@ -64,9 +70,21 @@ At the 21 new locations alone, the second test accepted 48.4% of the healthy 30-
 | `marks-second-computer.json` | The marks from the repeat on the second computer |
 | `tables.zip` | All result tables |
 | `report-without-copies.md`, `marks-without-copies.json`, `tables-without-copies.zip` | First test without the 8 copies |
+| `report-without-Providence.md`, `report-without-Selma-6-SSE.md`, and their marks | First test: the two repeats that `settings.md` names. They were part of the official run |
 | `stations.csv`, `told.csv` | Second test: every station and judged year, and its told chance |
 | `second-test-files-completeness.txt` | Share of hours of every station of the second test |
 | `independent-check` | Second test: a separately written calculation and its comparison with the official result |
+| Folder `results-second-test-corrected` | Second test with all gaps counted: report, marks, tables, and the list of the windows that are left out |
+
+## Files of the paper
+
+Added after both tests. They change no rule and no official result.
+
+| Folder | What it is |
+| --- | --- |
+| `exploratory` | Calculations made after the second test, with their results. Its README says which script belongs to which table |
+| `figures` | Numbers behind the plots of the paper, the Veusz projects, and the source of the method diagram |
+| `download` | Programs that get the data from NOAA |
 
 ## Use
 
@@ -83,6 +101,7 @@ python correction_first_test.py DATA.zip [DATA.zip ...] --out results-without-co
 python second_test.py open-data DATA.zip [DATA.zip ...] --out open-data          # data of the first test
 python second_test.py check-files KEEP_CLOSED.zip [KEEP_CLOSED.zip ...]          # compares no stations
 python second_test.py run KEEP_CLOSED.zip [KEEP_CLOSED.zip ...] --out second-test-results
+python correction_second_test.py KEEP_CLOSED.zip [KEEP_CLOSED.zip ...] --out results-with-all-gaps
 ```
 
 Data: NOAA USCRN hourly files (T_CALC) and GHCNh hourly files, packed as zip files with `stations_chosen.csv`.

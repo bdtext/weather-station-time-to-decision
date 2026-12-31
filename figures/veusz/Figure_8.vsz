@@ -1,0 +1,189 @@
+# Veusz saved document (version 4.2.1)
+
+SetCompatLevel(0)
+ImportString('high_x(numeric)','''
+1.045000e+00
+2.090000e+00
+3.135000e+00
+5.225000e+00
+7.315000e+00
+1.045000e+01
+1.463000e+01
+2.194500e+01
+3.135000e+01
+4.702500e+01
+''')
+ImportString('high_y(numeric),+,-','''
+9.844267e-01 3.611833e-01 -3.672062e-01
+8.018680e-01 3.470870e-01 -3.037745e-01
+7.392457e-01 2.385848e-01 -2.851159e-01
+6.113770e-01 2.079540e-01 -2.213050e-01
+5.649790e-01 2.006120e-01 -2.055258e-01
+4.807970e-01 1.898706e-01 -1.390175e-01
+4.262380e-01 2.230260e-01 -1.135205e-01
+3.361760e-01 1.979730e-01 -7.929900e-02
+3.368330e-01 1.707880e-01 -1.105965e-01
+2.886160e-01 1.799495e-01 -9.681950e-02
+''')
+ImportString('independent_x(numeric)','''
+1.000000e+00
+4.500000e+01
+''')
+ImportString('independent_y(numeric)','''
+5.720265e-01
+8.527268e-02
+''')
+ImportString('other_x(numeric)','''
+1.000000e+00
+2.000000e+00
+3.000000e+00
+5.000000e+00
+7.000000e+00
+1.000000e+01
+1.400000e+01
+2.100000e+01
+3.000000e+01
+4.500000e+01
+''')
+ImportString('other_y(numeric),+,-','''
+5.720265e-01 1.963384e-01 -1.601046e-01
+4.628210e-01 1.774725e-01 -1.242286e-01
+3.983900e-01 1.801888e-01 -8.972725e-02
+3.562810e-01 1.595760e-01 -9.457225e-02
+3.331760e-01 1.366747e-01 -9.466850e-02
+3.140205e-01 1.072747e-01 -9.585100e-02
+2.932095e-01 1.144336e-01 -9.190175e-02
+2.601638e-01 9.674375e-02 -7.430888e-02
+2.288635e-01 1.209777e-01 -5.602450e-02
+2.162265e-01 9.363350e-02 -6.392950e-02
+''')
+Set('width', '4.2in')
+Set('height', '3.0in')
+Set('StyleSheet/axis-function/autoRange', 'next-tick')
+Add('page', name='page1', autoadd=False)
+To('page1')
+Set('width', '3.5in')
+Set('height', '2.5in')
+Add('graph', name='graph1', autoadd=False)
+To('graph1')
+Set('leftMargin', '0.47in')
+Set('rightMargin', '0.06in')
+Set('topMargin', '0.42cm')
+Set('bottomMargin', '0.42in')
+Set('Background/hide', True)
+Set('Border/hide', True)
+Add('axis', name='x', autoadd=False)
+To('x')
+Set('hide', False)
+Set('label', 'Comparison time \\italic{N} (days)')
+Set('min', 0.88)
+Set('max', 51.0)
+Set('log', True)
+Set('autoMirror', False)
+Set('outerticks', True)
+Set('Line/width', '0.7pt')
+Set('Label/font', 'Arial')
+Set('Label/size', '8pt')
+Set('TickLabels/font', 'Arial')
+Set('TickLabels/size', '7.5pt')
+Set('TickLabels/format', '%Vg')
+Set('MajorTicks/width', '0.7pt')
+Set('MajorTicks/length', '3pt')
+Set('MajorTicks/manualTicks', [1.0, 2.0, 3.0, 5.0, 7.0, 14.0, 30.0, 45.0])
+Set('MinorTicks/hide', True)
+Set('GridLines/color', '#E2E2E2')
+Set('GridLines/width', '0.5pt')
+Set('GridLines/style', 'solid')
+Set('GridLines/hide', True)
+To('..')
+Add('axis', name='y', autoadd=False)
+To('y')
+Set('hide', False)
+Set('label', 'Uncertainty \\italic{u}(\\italic{N}) (°C)')
+Set('min', 0.08)
+Set('max', 1.6)
+Set('log', True)
+Set('autoMirror', False)
+Set('outerticks', True)
+Set('direction', 'vertical')
+Set('Line/width', '0.7pt')
+Set('Label/font', 'Arial')
+Set('Label/size', '8pt')
+Set('TickLabels/font', 'Arial')
+Set('TickLabels/size', '7.5pt')
+Set('TickLabels/format', '%Vg')
+Set('MajorTicks/width', '0.7pt')
+Set('MajorTicks/length', '3pt')
+Set('MajorTicks/manualTicks', [0.1, 0.2, 0.3, 0.5, 1.0, 1.5])
+Set('MinorTicks/hide', True)
+Set('GridLines/color', '#E2E2E2')
+Set('GridLines/width', '0.5pt')
+Set('GridLines/style', 'solid')
+Set('GridLines/hide', False)
+To('..')
+Add('xy', name='high', autoadd=False)
+To('high')
+Set('marker', 'square')
+Set('markerSize', '2.0pt')
+Set('color', '#C44E00')
+Set('xData', 'high_x')
+Set('yData', 'high_y')
+Set('key', 'At least 100 m above the neighbors (23)')
+Set('errorStyle', 'bar')
+Set('PlotLine/color', '#C44E00')
+Set('PlotLine/width', '1.7pt')
+Set('PlotLine/style', 'solid')
+Set('MarkerLine/hide', True)
+Set('MarkerFill/color', '#C44E00')
+Set('ErrorBarLine/color', '#C44E00')
+Set('ErrorBarLine/width', '0.7pt')
+To('..')
+Add('xy', name='other', autoadd=False)
+To('other')
+Set('marker', 'circle')
+Set('markerSize', '2.0pt')
+Set('color', '#0072B2')
+Set('xData', 'other_x')
+Set('yData', 'other_y')
+Set('key', 'Other locations (64)')
+Set('errorStyle', 'bar')
+Set('PlotLine/color', '#0072B2')
+Set('PlotLine/width', '1.7pt')
+Set('PlotLine/style', 'solid')
+Set('MarkerLine/hide', True)
+Set('MarkerFill/color', '#0072B2')
+Set('ErrorBarLine/color', '#0072B2')
+Set('ErrorBarLine/width', '0.7pt')
+To('..')
+Add('xy', name='independent', autoadd=False)
+To('independent')
+Set('marker', 'none')
+Set('markerSize', '1.6pt')
+Set('color', '#7A7A7A')
+Set('xData', 'independent_x')
+Set('yData', 'independent_y')
+Set('key', 'If the days were independent')
+Set('PlotLine/color', '#7A7A7A')
+Set('PlotLine/width', '1.2pt')
+Set('PlotLine/style', 'dotted')
+Set('MarkerLine/hide', True)
+Set('MarkerFill/color', '#7A7A7A')
+To('..')
+Add('key', name='key1', autoadd=False)
+To('key1')
+Set('Text/font', 'Arial')
+Set('Text/size', '7.5pt')
+Set('Background/hide', True)
+Set('Border/color', 'grey')
+Set('Border/transparency', 60)
+Set('Border/hide', False)
+Set('horzPosn', 'left')
+Set('vertPosn', 'bottom')
+Set('keyLength', '0.55cm')
+Set('horzManual', 0.0)
+Set('vertManual', 1.03)
+Set('marginSize', 0.25)
+Set('columns', 1)
+To('..')
+To('..')
+To('..')

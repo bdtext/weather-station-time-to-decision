@@ -1,0 +1,246 @@
+# Veusz saved document (version 4.2.1)
+
+SetCompatLevel(0)
+ImportString('accept_x(date)','''
+2023-01-08T00:00:00
+2023-01-22T00:00:00
+2023-02-05T00:00:00
+2023-03-05T00:00:00
+2023-03-19T00:00:00
+2023-04-02T00:00:00
+2023-04-16T00:00:00
+2023-04-30T00:00:00
+2023-05-14T00:00:00
+2023-05-28T00:00:00
+2023-07-09T00:00:00
+2023-07-23T00:00:00
+2023-08-06T00:00:00
+2023-08-20T00:00:00
+2023-09-03T00:00:00
+2023-09-17T00:00:00
+2023-10-01T00:00:00
+2023-10-15T00:00:00
+2023-10-29T00:00:00
+2023-11-12T00:00:00
+2023-11-26T00:00:00
+2023-12-10T00:00:00
+2023-12-24T00:00:00
+''')
+ImportString('accept_y(numeric)','''
+-4.402942e-01
+-3.367547e-01
+3.444590e-02
+2.911706e-01
+-9.993204e-02
+1.253632e-01
+2.011370e-01
+1.742001e-01
+-8.329529e-02
+-3.977784e-02
+3.137797e-02
+-1.241052e-01
+-1.402080e-02
+1.181874e-01
+4.553645e-02
+-6.533477e-02
+-2.375265e-01
+9.428395e-03
+9.892528e-02
+2.477667e-01
+3.886949e-01
+2.354895e-01
+1.858861e-01
+''')
+ImportString('reject_x(date)','''
+2023-06-11T00:00:00
+2023-06-25T00:00:00
+''')
+ImportString('reject_y(numeric)','''
+2.181971e+00
+2.151046e+00
+''')
+ImportString('wait_x(date)','''
+2023-02-19T00:00:00
+''')
+ImportString('wait_y(numeric)','''
+2.691311e-01
+''')
+ImportString('zero_x(date)','''
+2022-12-22T00:00:00
+2024-01-12T00:00:00
+''')
+ImportString('zero_y(numeric)','''
+0.000000e+00
+0.000000e+00
+''')
+Set('width', '3.52in')
+Set('height', '2.75in')
+Set('StyleSheet/axis-function/autoRange', 'next-tick')
+Add('page', name='page1', autoadd=False)
+To('page1')
+Set('width', '3.5in')
+Set('height', '2.5in')
+Add('graph', name='graph1', autoadd=False)
+To('graph1')
+Set('leftMargin', '0.47in')
+Set('rightMargin', '0.06in')
+Set('topMargin', '0.42cm')
+Set('bottomMargin', '0.42in')
+Set('Background/hide', True)
+Set('Border/hide', True)
+Add('axis', name='x', autoadd=False)
+To('x')
+Set('hide', False)
+Set('label', '')
+Set('min', 440899200.0)
+Set('max', 474249600.0)
+Set('log', False)
+Set('mode', 'datetime')
+Set('autoMirror', False)
+Set('outerticks', True)
+Set('Line/width', '0.7pt')
+Set('Label/font', 'Arial')
+Set('Label/size', '8pt')
+Set('TickLabels/font', 'Arial')
+Set('TickLabels/size', '7.5pt')
+Set('TickLabels/format', '%VDb\\\\%VDY')
+Set('MajorTicks/width', '0.7pt')
+Set('MajorTicks/length', '3pt')
+Set('MajorTicks/manualTicks', [441763200.0, 449539200.0, 457401600.0, 465350400.0, 473299200.0])
+Set('MinorTicks/hide', True)
+Set('GridLines/color', '#E2E2E2')
+Set('GridLines/width', '0.5pt')
+Set('GridLines/style', 'solid')
+Set('GridLines/hide', True)
+To('..')
+Add('axis', name='y', autoadd=False)
+To('y')
+Set('hide', False)
+Set('label', 'Mean difference \\italic{D} (°C)')
+Set('min', -1.65)
+Set('max', 2.75)
+Set('log', False)
+Set('autoMirror', False)
+Set('outerticks', True)
+Set('direction', 'vertical')
+Set('Line/width', '0.7pt')
+Set('Label/font', 'Arial')
+Set('Label/size', '8pt')
+Set('TickLabels/font', 'Arial')
+Set('TickLabels/size', '7.5pt')
+Set('TickLabels/format', '%Vg')
+Set('MajorTicks/width', '0.7pt')
+Set('MajorTicks/length', '3pt')
+Set('MajorTicks/manualTicks', [-1.0, 0.0, 1.0, 2.0])
+Set('MinorTicks/hide', True)
+Set('GridLines/color', '#E2E2E2')
+Set('GridLines/width', '0.5pt')
+Set('GridLines/style', 'solid')
+Set('GridLines/hide', True)
+To('..')
+Add('label', name='label1', autoadd=False)
+To('label1')
+Set('label', 'too warm from\\\\9 to 28 June 2023')
+Set('xPos', [0.5233160621761658])
+Set('yPos', [0.875])
+Set('positioning', 'relative')
+Set('alignHorz', 'left')
+Set('alignVert', 'centre')
+Set('margin', '0pt')
+Set('Text/font', 'Arial')
+Set('Text/size', '7.5pt')
+Set('Text/color', '#222222')
+Set('Background/color', '#FFFFFF')
+Set('Background/hide', True)
+To('..')
+Add('xy', name='accept', autoadd=False)
+To('accept')
+Set('marker', 'circle')
+Set('markerSize', '2.1pt')
+Set('color', '#0072B2')
+Set('xData', 'accept_x')
+Set('yData', 'accept_y')
+Set('key', 'Accept')
+Set('PlotLine/hide', True)
+Set('MarkerLine/hide', True)
+Set('MarkerFill/color', '#0072B2')
+To('..')
+Add('xy', name='wait', autoadd=False)
+To('wait')
+Set('marker', 'diamond')
+Set('markerSize', '2.4pt')
+Set('color', '#808080')
+Set('xData', 'wait_x')
+Set('yData', 'wait_y')
+Set('key', 'Wait')
+Set('PlotLine/hide', True)
+Set('MarkerLine/hide', True)
+Set('MarkerFill/color', '#808080')
+To('..')
+Add('xy', name='reject', autoadd=False)
+To('reject')
+Set('marker', 'cross')
+Set('markerSize', '2.5pt')
+Set('color', '#C44E00')
+Set('xData', 'reject_x')
+Set('yData', 'reject_y')
+Set('key', 'Reject')
+Set('PlotLine/hide', True)
+Set('MarkerLine/hide', True)
+Set('MarkerFill/color', '#C44E00')
+To('..')
+Add('label', name='label2', autoadd=False)
+To('label2')
+Set('label', 'tolerance ±1 °C')
+Set('xPos', [0.985])
+Set('yPos', [0.19318181818181815])
+Set('positioning', 'relative')
+Set('alignHorz', 'right')
+Set('alignVert', 'centre')
+Set('margin', '0pt')
+Set('Text/font', 'Arial')
+Set('Text/size', '7.5pt')
+Set('Text/color', '#3F6277')
+Set('Background/color', '#FFFFFF')
+Set('Background/hide', True)
+To('..')
+Add('xy', name='zero', autoadd=False)
+To('zero')
+Set('marker', 'none')
+Set('markerSize', '1.6pt')
+Set('color', '#BBBBBB')
+Set('xData', 'zero_x')
+Set('yData', 'zero_y')
+Set('key', '')
+Set('PlotLine/color', '#BBBBBB')
+Set('PlotLine/width', '0.6pt')
+Set('PlotLine/style', 'solid')
+Set('MarkerLine/hide', True)
+Set('MarkerFill/color', '#BBBBBB')
+To('..')
+Add('polygon', name='tolerance', autoadd=False)
+To('tolerance')
+Set('xPos', [0.0, 1.0, 1.0, 0.0])
+Set('yPos', [0.1477272727272727, 0.1477272727272727, 0.6022727272727272, 0.6022727272727272])
+Set('positioning', 'relative')
+Set('Line/hide', True)
+Set('Fill/color', '#E8F0F5')
+Set('Fill/hide', False)
+To('..')
+Add('key', name='key1', autoadd=False)
+To('key1')
+Set('Text/font', 'Arial')
+Set('Text/size', '7.5pt')
+Set('Background/hide', True)
+Set('Border/color', 'grey')
+Set('Border/hide', False)
+Set('horzPosn', 'left')
+Set('vertPosn', 'top')
+Set('keyLength', '0.28cm')
+Set('horzManual', 0.0)
+Set('vertManual', 1.02)
+Set('marginSize', 0.25)
+Set('columns', 1)
+To('..')
+To('..')
+To('..')
