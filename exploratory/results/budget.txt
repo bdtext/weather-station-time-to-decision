@@ -1,0 +1,15 @@
+133 station-years at 87 locations
+
+Table 6: 14 days, C            median location   root mean square
+Change from year to year            0.10               0.14
+Season                              0.11               0.18
+Weather and noise, scatter          0.25               0.38
+Combined, u(14)                     0.32               0.44
+Rounding of the neighbors          0.005              0.007
+Time difference of 15 minutes      0.010              0.017
+Sensors, 0.1 C in each             0.062              0.064
+
+shares of the variance, mean of the shares of all locations: {'change': 16.0, 'season': 19.0, 'scatter': 65.0}
+shares of the variance, from the root mean squares: {'change': 11.0, 'season': 16.0, 'scatter': 73.0}
+sensitivity coefficients: root sum of squares 0.62 (median location), sum 0.99 (mean)
+u(N) follows N to the power -0.26 (median location; quartiles -0.31 and -0.22): twice the days lower it by 16%, independent days would by 29%

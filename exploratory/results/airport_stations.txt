@@ -1,0 +1,6 @@
+673 station-years to try at 87 locations
+climate reference stations: judged windows 3397 rejected 5 confirmed by the plain check 3
+station-years 673 stations 428 | with a result 606 of 412 stations, 15544 judged windows, rejected 56
+confirmed by the plain check: 52 of 56 windows; 29 of 30 station-years; 28 stations
+14 days: accepted 43.2 (38.2-48.4), rejected 0.4 (0.2-0.7), 2 C added and rejected 64.5 (60.8-68.0), wrong inside 4.8 (4.2-5.4), wrong outside 3.2 (2.8-3.7), median u 0.41
+30 days: accepted 50.0 (44.6-55.3), rejected 0.3 (0.1-0.6), 2 C added and rejected 68.4 (64.7-72.1), wrong inside 4.5 (3.8-5.2), wrong outside 3.5 (2.9-4.1), median u 0.35

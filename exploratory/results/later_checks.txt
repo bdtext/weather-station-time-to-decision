@@ -1,0 +1,67 @@
+A  the change from one year to the next (without Newton)
+  A 14 d, trusted neighbors: root mean square of the yearly mean of D (C), past years, judged years, ratio: [0.145, 0.232, [1.59, 1.29, 1.93]]
+  A 14 d, trusted neighbors: scatter of D within the year (C), past years, judged years, ratio: [0.419, 0.407, [0.97, 0.89, 1.06]]
+  A 30 d, trusted neighbors: root mean square of the yearly mean of D (C), past years, judged years, ratio: [0.147, 0.232, [1.58, 1.29, 1.91]]
+  A 30 d, trusted neighbors: scatter of D within the year (C), past years, judged years, ratio: [0.334, 0.333, [1.0, 0.92, 1.08]]
+  A first row of the uncertainty budget in the judged years (C), root mean square, all locations: 0.234
+  A 14 d, guard band alone, healthy windows beyond it on one side (mean of both sides), observed: 7.0
+  A 14 d, the same in a simulation with the measured scatter of every location, small sample only, no change from year to year: 4.9
+  A 14 d, the same in a simulation with the measured scatter of every location, same change in both years: 5.7
+  A 14 d, the same in a simulation with the measured scatter of every location, change of the judged years as measured: 8.6
+  A 30 d, guard band alone, healthy windows beyond it on one side (mean of both sides), observed: 6.6
+  A 30 d, the same in a simulation with the measured scatter of every location, small sample only, no change from year to year: 4.6
+  A 30 d, the same in a simulation with the measured scatter of every location, same change in both years: 5.9
+  A 30 d, the same in a simulation with the measured scatter of every location, change of the judged years as measured: 9.3
+  A 7 d, guard band alone, own past year (Eq. 5): {'accepted': [54.5, 46.3, 62.4], 'rejected': [71.6, 65.7, 77.1], 'inside': [6.6, 5.4, 7.9], 'outside': [5.1, 3.9, 6.4]}
+  A 7 d, guard band alone, change from year to year taken from the other locations: {'accepted': [54.1, 46.0, 62.0], 'rejected': [71.5, 65.7, 77.0], 'inside': [5.8, 4.7, 7.1], 'outside': [4.4, 3.3, 5.6]}
+  A 14 d, guard band alone, own past year (Eq. 5): {'accepted': [63.7, 56.0, 71.1], 'rejected': [76.9, 71.2, 82.2], 'inside': [7.2, 5.7, 8.8], 'outside': [6.4, 4.9, 8.1]}
+  A 14 d, guard band alone, change from year to year taken from the other locations: {'accepted': [63.6, 56.0, 70.9], 'rejected': [77.0, 71.4, 82.2], 'inside': [6.1, 4.7, 7.6], 'outside': [5.2, 3.9, 6.8]}
+  A 30 d, guard band alone, own past year (Eq. 5): {'accepted': [69.8, 62.5, 76.6], 'rejected': [80.5, 75.0, 85.4], 'inside': [6.8, 5.0, 8.8], 'outside': [6.2, 4.3, 8.2]}
+  A 30 d, guard band alone, change from year to year taken from the other locations: {'accepted': [70.4, 63.1, 77.3], 'rejected': [80.9, 75.5, 85.9], 'inside': [5.2, 3.6, 7.0], 'outside': [4.6, 3.1, 6.4]}
+B  wrong decisions by season and height, 14 days
+  B at least 100 m above the neighbors (23), wrong just inside: {'winter': [7.5, 4.5, 11.0], 'spring': [6.4, 3.5, 9.7], 'summer': [2.8, 0.7, 5.6], 'autumn': [2.9, 0.6, 6.5]}
+  B at least 100 m above the neighbors (23), wrong just outside: {'winter': [2.5, 0.8, 4.4], 'spring': [3.2, 1.3, 5.4], 'summer': [2.8, 0.7, 5.6], 'autumn': [2.6, 0.4, 6.1]}
+  B others (64), wrong just inside: {'winter': [3.3, 2.0, 4.9], 'spring': [2.4, 1.3, 3.9], 'summer': [3.5, 2.0, 5.4], 'autumn': [2.7, 1.8, 3.8]}
+  B others (64), wrong just outside: {'winter': [2.0, 1.2, 3.0], 'spring': [2.2, 1.1, 3.6], 'summer': [3.3, 1.8, 5.3], 'autumn': [2.6, 1.7, 3.7]}
+C  chance of rejecting an error of 2 C
+  C 7 d, average error in points: prediction, mean of the other locations: [[5.1, 4.3, 6.1], [21.6, 18.9, 24.4]]
+  C 14 d, average error in points: prediction, mean of the other locations: [[5.5, 4.5, 6.7], [20.2, 17.5, 23.1]]
+  C 30 d, average error in points: prediction, mean of the other locations: [[6.0, 4.7, 7.4], [19.1, 16.3, 22.1]]
+D  judged years, and correlation of neighboring windows
+  D new locations with a result, healthy accepted after 14 d, by judged year: {2023: [54.9, 18], 2024: [47.7, 17], 2025: [47.6, 16], 2026: [50.2, 9]}
+  D correlation of neighboring past windows by window length (d), mean over the locations: {1: 0.35, 2: 0.35, 3: 0.37, 5: 0.39, 7: 0.42, 10: 0.45, 14: 0.45, 21: 0.46, 30: 0.45, 45: 0.35}
+E  the change from year to year with all complete neighbors (without Newton)
+  E 14 d, all complete neighbors: root mean square of the yearly mean of D (C), past years, judged years, ratio: [0.184, 0.228, [1.24, 0.97, 1.56]]
+  E 14 d, all complete neighbors: scatter of D within the year (C), past years, judged years, ratio: [0.416, 0.388, [0.93, 0.85, 1.04]]
+  E 30 d, all complete neighbors: root mean square of the yearly mean of D (C), past years, judged years, ratio: [0.188, 0.228, [1.22, 0.95, 1.54]]
+  E 30 d, all complete neighbors: scatter of D within the year (C), past years, judged years, ratio: [0.34, 0.31, [0.91, 0.81, 1.05]]
+F  one year of 14-day comparisons, station-years with a result
+  F station-years, of these with a rejected healthy window: [133, 4]
+  F healthy station rejected at least once: [3.8, 0.4, 8.0]
+  F station just inside the tolerance rejected at least once: [42.8, 36.4, 49.4]
+  F station just outside accepted at least once: [33.6, 27.3, 40.3]
+  F error of 2 C found within 4 weeks: [81.8, 77.0, 86.1]
+  F error of 2 C found within 8 weeks: [88.3, 84.1, 91.9]
+  F error of 2 C found within 4 weeks from 1 January: [84.4, 79.1, 89.5]
+  F error of 2 C found within 8 weeks from 1 January: [90.9, 86.1, 95.2]
+G  gain over the median reference, with and without the extra widening of its guard band
+  G 14 d, as tested, gain in points: healthy accepted, 2 C rejected: [[16.0, 11.2, 21.0], [11.5, 8.5, 14.5]]
+  G 14 d, without the widening, gain in points: healthy accepted, 2 C rejected: [[14.4, 9.5, 19.5], [10.1, 7.1, 13.3]]
+  G 14 d, windows with a widened guard band: [7.6, 5.7, 9.6]
+  G 30 d, as tested, gain in points: healthy accepted, 2 C rejected: [[18.3, 13.1, 23.8], [12.9, 9.3, 16.6]]
+  G 30 d, without the widening, gain in points: healthy accepted, 2 C rejected: [[16.6, 11.2, 22.3], [11.4, 7.8, 15.2]]
+  G 30 d, windows with a widened guard band: [9.1, 6.6, 11.8]
+H  one trusted neighbor as the only reference: wrong decisions at the limit, mean of both sides
+  H pairs of a station-year and a neighbor, locations: [614, 87]
+  H 7 d, published factor: [5.6, 5.1, 6.2]
+  H 7 d, factor 2.0: [3.5, 3.1, 4.1]
+  H 14 d, published factor: [6.0, 5.4, 6.7]
+  H 14 d, factor 2.0: [4.2, 3.6, 4.8]
+  H 30 d, published factor: [5.9, 5.0, 6.8]
+  H 30 d, factor 2.2: [4.1, 3.4, 4.9]
+I  the window at Newton in which a neighbor (Camilla) failed
+  I GA_Newton_11_SW: {'first day': '2023-03-12', 'D': 9.06, 'u': 0.15, 'D without Camilla': -0.33, 'guard band alone': 'reject', 'full method': 'wait'}
+  I GA_Newton_8_W: {'first day': '2023-03-12', 'D': 10.11, 'u': 0.17, 'D without Camilla': -0.42, 'guard band alone': 'reject', 'full method': 'wait'}
+J  ordinary stations, 14-day windows
+  J judged, rejected, rejected and shown by the plain comparison: [15544, 56, 52]
+  J not rejected, of these shown by the plain comparison, in %: [15488, 1630, 10.5]

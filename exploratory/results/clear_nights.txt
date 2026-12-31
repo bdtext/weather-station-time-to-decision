@@ -1,0 +1,3 @@
+stations 55 locations 55 nights 39042
+at least 100 m above the neighbors (16): clear minus cloudy 1.6 (1.0 to 2.4) C | {'u median': 0.85, 'u median, index': 0.66, 'u learned': 0.53, 'u learned, index': 0.53}
+others (39): clear minus cloudy -0.1 (-0.4 to 0.1) C | {'u median': 0.4, 'u median, index': 0.34, 'u learned': 0.3, 'u learned, index': 0.3}

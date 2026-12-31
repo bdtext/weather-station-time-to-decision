@@ -1,0 +1,3 @@
+station-years: 673 in the results, 673 here, in both 673
+largest differences: trusted neighbors 0, u(14) 1e-14 C, accepted share 1e-16, judged windows 0, rejected windows 0
+rejected windows: 56 in the results, 56 here, in both 56, largest difference of D 4e-14 C

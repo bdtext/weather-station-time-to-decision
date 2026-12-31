@@ -1,0 +1,6 @@
+W  133 cases, 87 locations or groups; the rule promises 99.7% within 1 C
+  W hours: asked for at the median 14.5 (from 3 to 102); healthy means within the tolerance 81.9% (79.7 to 84.1)
+  W days: asked for at the median 4.0 (from 1 to 52); healthy means within the tolerance 94.3% (92.9 to 95.7)
+X  72 cases, 72 locations or groups; the rule promises 99.7% within 1 C
+  X hours: asked for at the median 17.0 (from 8 to 44); healthy means within the tolerance 81.9% (80.3 to 83.4)
+  X days: asked for at the median 5.0 (from 2 to 15); healthy means within the tolerance 97.5% (96.9 to 98.0)

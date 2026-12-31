@@ -1,0 +1,1667 @@
+{
+ "K 7 d, guard band alone, Eq. (4)": {
+  "accepted": [
+   54.5,
+   46.3,
+   62.4
+  ],
+  "rejected": [
+   71.6,
+   65.7,
+   77.1
+  ],
+  "inside": [
+   6.6,
+   5.4,
+   7.9
+  ],
+  "outside": [
+   5.1,
+   3.9,
+   6.4
+  ]
+ },
+ "K 7 d, guard band alone, independent days": {
+  "accepted": [
+   70.8,
+   64.1,
+   77.2
+  ],
+  "rejected": [
+   82.1,
+   77.6,
+   86.3
+  ],
+  "inside": [
+   15.7,
+   14.2,
+   17.3
+  ],
+  "outside": [
+   14.1,
+   12.5,
+   15.9
+  ]
+ },
+ "K 7 d, guard band alone, autoregressive": {
+  "accepted": [
+   62.5,
+   54.8,
+   70.0
+  ],
+  "rejected": [
+   76.4,
+   70.8,
+   81.7
+  ],
+  "inside": [
+   10.0,
+   8.5,
+   11.6
+  ],
+  "outside": [
+   8.6,
+   7.0,
+   10.3
+  ]
+ },
+ "K 7 d, guard band alone, estimated correlations": {
+  "accepted": [
+   59.2,
+   51.3,
+   67.0
+  ],
+  "rejected": [
+   74.5,
+   68.8,
+   79.9
+  ],
+  "inside": [
+   8.6,
+   7.3,
+   10.1
+  ],
+  "outside": [
+   7.2,
+   5.8,
+   8.7
+  ]
+ },
+ "K 7 d, guard band alone, autoregressive and yearly mean": {
+  "accepted": [
+   59.7,
+   51.9,
+   67.2
+  ],
+  "rejected": [
+   74.8,
+   69.2,
+   80.1
+  ],
+  "inside": [
+   8.3,
+   6.9,
+   9.9
+  ],
+  "outside": [
+   6.9,
+   5.5,
+   8.4
+  ]
+ },
+ "K 7 d, guard band alone, estimated correlations and yearly mean": {
+  "accepted": [
+   56.7,
+   48.7,
+   64.3
+  ],
+  "rejected": [
+   73.1,
+   67.3,
+   78.5
+  ],
+  "inside": [
+   7.3,
+   6.0,
+   8.7
+  ],
+  "outside": [
+   5.8,
+   4.5,
+   7.2
+  ]
+ },
+ "K 14 d, guard band alone, Eq. (4)": {
+  "accepted": [
+   63.7,
+   56.0,
+   71.1
+  ],
+  "rejected": [
+   76.9,
+   71.2,
+   82.2
+  ],
+  "inside": [
+   7.2,
+   5.7,
+   8.8
+  ],
+  "outside": [
+   6.4,
+   4.9,
+   8.1
+  ]
+ },
+ "K 14 d, guard band alone, independent days": {
+  "accepted": [
+   80.0,
+   74.3,
+   85.3
+  ],
+  "rejected": [
+   87.1,
+   83.1,
+   90.8
+  ],
+  "inside": [
+   20.5,
+   18.9,
+   22.3
+  ],
+  "outside": [
+   19.4,
+   17.6,
+   21.4
+  ]
+ },
+ "K 14 d, guard band alone, autoregressive": {
+  "accepted": [
+   73.7,
+   66.9,
+   80.1
+  ],
+  "rejected": [
+   82.8,
+   77.8,
+   87.5
+  ],
+  "inside": [
+   13.6,
+   11.9,
+   15.5
+  ],
+  "outside": [
+   12.6,
+   10.8,
+   14.5
+  ]
+ },
+ "K 14 d, guard band alone, estimated correlations": {
+  "accepted": [
+   70.8,
+   63.8,
+   77.3
+  ],
+  "rejected": [
+   81.0,
+   75.8,
+   85.9
+  ],
+  "inside": [
+   11.4,
+   9.7,
+   13.2
+  ],
+  "outside": [
+   10.5,
+   8.7,
+   12.3
+  ]
+ },
+ "K 14 d, guard band alone, autoregressive and yearly mean": {
+  "accepted": [
+   71.1,
+   64.1,
+   77.7
+  ],
+  "rejected": [
+   81.5,
+   76.4,
+   86.2
+  ],
+  "inside": [
+   10.8,
+   9.2,
+   12.6
+  ],
+  "outside": [
+   9.8,
+   8.1,
+   11.6
+  ]
+ },
+ "K 14 d, guard band alone, estimated correlations and yearly mean": {
+  "accepted": [
+   68.4,
+   61.3,
+   75.1
+  ],
+  "rejected": [
+   79.7,
+   74.4,
+   84.6
+  ],
+  "inside": [
+   9.3,
+   7.7,
+   11.0
+  ],
+  "outside": [
+   8.4,
+   6.8,
+   10.2
+  ]
+ },
+ "K 30 d, guard band alone, Eq. (4)": {
+  "accepted": [
+   69.8,
+   62.5,
+   76.6
+  ],
+  "rejected": [
+   80.5,
+   75.0,
+   85.4
+  ],
+  "inside": [
+   6.8,
+   5.0,
+   8.8
+  ],
+  "outside": [
+   6.2,
+   4.3,
+   8.2
+  ]
+ },
+ "K 30 d, guard band alone, independent days": {
+  "accepted": [
+   87.5,
+   82.9,
+   91.6
+  ],
+  "rejected": [
+   91.1,
+   87.4,
+   94.3
+  ],
+  "inside": [
+   25.7,
+   23.7,
+   27.6
+  ],
+  "outside": [
+   25.1,
+   23.1,
+   27.0
+  ]
+ },
+ "K 30 d, guard band alone, autoregressive": {
+  "accepted": [
+   82.5,
+   76.6,
+   87.8
+  ],
+  "rejected": [
+   87.9,
+   83.3,
+   91.9
+  ],
+  "inside": [
+   19.3,
+   17.0,
+   21.6
+  ],
+  "outside": [
+   18.7,
+   16.4,
+   21.0
+  ]
+ },
+ "K 30 d, guard band alone, estimated correlations": {
+  "accepted": [
+   79.8,
+   73.5,
+   85.6
+  ],
+  "rejected": [
+   86.1,
+   81.1,
+   90.6
+  ],
+  "inside": [
+   15.8,
+   13.5,
+   18.1
+  ],
+  "outside": [
+   15.1,
+   12.8,
+   17.5
+  ]
+ },
+ "K 30 d, guard band alone, autoregressive and yearly mean": {
+  "accepted": [
+   79.4,
+   73.2,
+   85.1
+  ],
+  "rejected": [
+   86.3,
+   81.6,
+   90.5
+  ],
+  "inside": [
+   14.0,
+   11.7,
+   16.3
+  ],
+  "outside": [
+   13.4,
+   11.1,
+   15.8
+  ]
+ },
+ "K 30 d, guard band alone, estimated correlations and yearly mean": {
+  "accepted": [
+   77.2,
+   70.7,
+   83.1
+  ],
+  "rejected": [
+   84.7,
+   79.7,
+   89.3
+  ],
+  "inside": [
+   11.7,
+   9.6,
+   13.9
+  ],
+  "outside": [
+   11.1,
+   9.0,
+   13.3
+  ]
+ },
+ "K 14 d, u from the formula divided by u from Eq. (4), median location, independent days": 0.54,
+ "K 14 d, u from the formula divided by u from Eq. (4), median location, autoregressive": 0.74,
+ "K 14 d, u from the formula divided by u from Eq. (4), median location, estimated correlations": 0.84,
+ "K 14 d, u from the formula divided by u from Eq. (4), median location, autoregressive and yearly mean": 0.84,
+ "K 14 d, u from the formula divided by u from Eq. (4), median location, estimated correlations and yearly mean": 0.93,
+ "L cases in which the predicted chance to reject 2 C is lower than that to accept a healthy station, all cases": [
+  0,
+  798
+ ],
+ "L wanted 50%": {
+  "station-years": [
+   104,
+   149
+  ],
+  "locations": 72,
+  "days, median and quartiles": [
+   7.0,
+   7.0,
+   14.0
+  ],
+  "predicted": [
+   71.2,
+   67.8,
+   74.7
+  ],
+  "observed": [
+   64.5,
+   59.1,
+   69.8
+  ],
+  "station-years that reached the wanted chance, %": 80,
+  "2 C rejected, predicted": [
+   85.4,
+   83.7,
+   87.2
+  ],
+  "2 C rejected, observed": [
+   82.0,
+   79.2,
+   84.6
+  ],
+  "wrong just inside": [
+   3.8,
+   2.9,
+   5.0
+  ],
+  "wrong just outside": [
+   3.6,
+   2.7,
+   4.6
+  ]
+ },
+ "L wanted 80%": {
+  "station-years": [
+   67,
+   149
+  ],
+  "locations": 46,
+  "days, median and quartiles": [
+   10.0,
+   7.0,
+   17.5
+  ],
+  "predicted": [
+   89.0,
+   87.4,
+   90.6
+  ],
+  "observed": [
+   82.0,
+   77.1,
+   86.3
+  ],
+  "station-years that reached the wanted chance, %": 67,
+  "2 C rejected, predicted": [
+   94.5,
+   93.7,
+   95.3
+  ],
+  "2 C rejected, observed": [
+   90.9,
+   88.4,
+   93.1
+  ],
+  "wrong just inside": [
+   3.4,
+   2.6,
+   4.3
+  ],
+  "wrong just outside": [
+   3.4,
+   2.6,
+   4.3
+  ]
+ },
+ "L wanted 90%": {
+  "station-years": [
+   58,
+   149
+  ],
+  "locations": 42,
+  "days, median and quartiles": [
+   14.0,
+   7.0,
+   30.0
+  ],
+  "predicted": [
+   94.0,
+   93.2,
+   94.7
+  ],
+  "observed": [
+   86.7,
+   81.7,
+   90.9
+  ],
+  "station-years that reached the wanted chance, %": 57,
+  "2 C rejected, predicted": [
+   97.0,
+   96.6,
+   97.4
+  ],
+  "2 C rejected, observed": [
+   93.4,
+   90.8,
+   95.4
+  ],
+  "wrong just inside": [
+   3.0,
+   2.1,
+   3.9
+  ],
+  "wrong just outside": [
+   3.0,
+   2.1,
+   3.9
+  ]
+ },
+ "L wanted 90%: station-years with an observed chance of at least 80%, %": 79,
+ "L 7 d, predicted minus observed chance of acceptance, all station-years with a result, points": [
+  1.4,
+  -0.9,
+  3.8
+ ],
+ "L 10 d, predicted minus observed chance of acceptance, all station-years with a result, points": [
+  1.3,
+  -1.3,
+  4.2
+ ],
+ "L 14 d, predicted minus observed chance of acceptance, all station-years with a result, points": [
+  2.5,
+  -0.1,
+  5.5
+ ],
+ "L 21 d, predicted minus observed chance of acceptance, all station-years with a result, points": [
+  3.7,
+  0.8,
+  6.9
+ ],
+ "L 30 d, predicted minus observed chance of acceptance, all station-years with a result, points": [
+  4.1,
+  0.9,
+  7.4
+ ],
+ "L 45 d, predicted minus observed chance of acceptance, all station-years with a result, points": [
+  3.9,
+  0.4,
+  7.7
+ ],
+ "M 7 d, one fixed limit with 5% false alarms in the past year (C)": 0.98,
+ "M 7 d, error of 0 C": {
+  "accepted": [
+   44.6,
+   37.2,
+   52.0
+  ],
+  "rejected": [
+   0.2,
+   0.1,
+   0.4
+  ],
+  "wait": [
+   55.2,
+   47.8,
+   62.5
+  ],
+  "|D| above the tolerance (rejected, or wait)": [
+   5.9,
+   4.1,
+   8.1
+  ],
+  "alarm of the fixed limit": [
+   6.2,
+   4.3,
+   8.5
+  ]
+ },
+ "M 7 d, error of 0.5 C": {
+  "accepted": [
+   25.4,
+   20.7,
+   30.3
+  ],
+  "rejected": [
+   0.5,
+   0.3,
+   0.7
+  ],
+  "wait": [
+   74.1,
+   69.3,
+   78.7
+  ],
+  "|D| above the tolerance (rejected, or wait)": [
+   12.7,
+   10.3,
+   15.2
+  ],
+  "alarm of the fixed limit": [
+   13.3,
+   10.9,
+   15.8
+  ]
+ },
+ "M 7 d, error of 0.999 C": {
+  "accepted": [
+   2.1,
+   1.6,
+   2.6
+  ],
+  "rejected": [
+   3.2,
+   2.7,
+   3.8
+  ],
+  "wait": [
+   94.7,
+   93.7,
+   95.6
+  ],
+  "|D| above the tolerance (rejected, or wait)": [
+   50.4,
+   50.1,
+   50.8
+  ],
+  "alarm of the fixed limit": [
+   52.3,
+   51.9,
+   52.7
+  ]
+ },
+ "M 7 d, error of 1.001 C": {
+  "accepted": [
+   2.1,
+   1.6,
+   2.6
+  ],
+  "rejected": [
+   3.3,
+   2.7,
+   3.8
+  ],
+  "wait": [
+   94.7,
+   93.7,
+   95.6
+  ],
+  "|D| above the tolerance (rejected, or wait)": [
+   50.6,
+   50.3,
+   51.0
+  ],
+  "alarm of the fixed limit": [
+   52.5,
+   52.1,
+   53.0
+  ]
+ },
+ "M 7 d, error of 1.5 C": {
+  "accepted": [
+   0.1,
+   0.0,
+   0.2
+  ],
+  "rejected": [
+   31.3,
+   27.4,
+   35.4
+  ],
+  "wait": [
+   68.6,
+   64.5,
+   72.5
+  ],
+  "|D| above the tolerance (rejected, or wait)": [
+   88.6,
+   86.6,
+   90.6
+  ],
+  "alarm of the fixed limit": [
+   89.1,
+   87.1,
+   91.0
+  ]
+ },
+ "M 7 d, error of 2 C": {
+  "accepted": [
+   0.0,
+   0.0,
+   0.1
+  ],
+  "rejected": [
+   66.9,
+   61.5,
+   72.1
+  ],
+  "wait": [
+   33.1,
+   27.9,
+   38.5
+  ],
+  "|D| above the tolerance (rejected, or wait)": [
+   97.2,
+   96.1,
+   98.0
+  ],
+  "alarm of the fixed limit": [
+   97.3,
+   96.2,
+   98.1
+  ]
+ },
+ "M 14 d, one fixed limit with 5% false alarms in the past year (C)": 0.83,
+ "M 14 d, error of 0 C": {
+  "accepted": [
+   54.5,
+   47.0,
+   61.7
+  ],
+  "rejected": [
+   0.2,
+   0.0,
+   0.4
+  ],
+  "wait": [
+   45.3,
+   38.1,
+   52.8
+  ],
+  "|D| above the tolerance (rejected, or wait)": [
+   4.3,
+   2.8,
+   6.2
+  ],
+  "alarm of the fixed limit": [
+   6.7,
+   4.6,
+   9.1
+  ]
+ },
+ "M 14 d, error of 0.5 C": {
+  "accepted": [
+   32.6,
+   27.5,
+   37.9
+  ],
+  "rejected": [
+   0.5,
+   0.2,
+   0.7
+  ],
+  "wait": [
+   66.9,
+   61.7,
+   72.0
+  ],
+  "|D| above the tolerance (rejected, or wait)": [
+   10.5,
+   8.3,
+   13.0
+  ],
+  "alarm of the fixed limit": [
+   18.6,
+   15.9,
+   21.3
+  ]
+ },
+ "M 14 d, error of 0.999 C": {
+  "accepted": [
+   2.7,
+   2.0,
+   3.5
+  ],
+  "rejected": [
+   3.5,
+   2.7,
+   4.3
+  ],
+  "wait": [
+   93.8,
+   92.2,
+   95.2
+  ],
+  "|D| above the tolerance (rejected, or wait)": [
+   50.1,
+   49.9,
+   50.4
+  ],
+  "alarm of the fixed limit": [
+   71.7,
+   69.7,
+   73.7
+  ]
+ },
+ "M 14 d, error of 1.001 C": {
+  "accepted": [
+   2.6,
+   1.9,
+   3.4
+  ],
+  "rejected": [
+   3.6,
+   2.8,
+   4.4
+  ],
+  "wait": [
+   93.8,
+   92.2,
+   95.2
+  ],
+  "|D| above the tolerance (rejected, or wait)": [
+   50.4,
+   50.2,
+   50.6
+  ],
+  "alarm of the fixed limit": [
+   71.9,
+   69.9,
+   73.9
+  ]
+ },
+ "M 14 d, error of 1.5 C": {
+  "accepted": [
+   0.2,
+   0.1,
+   0.4
+  ],
+  "rejected": [
+   37.1,
+   32.7,
+   41.7
+  ],
+  "wait": [
+   62.6,
+   58.1,
+   67.1
+  ],
+  "|D| above the tolerance (rejected, or wait)": [
+   90.4,
+   88.3,
+   92.3
+  ],
+  "alarm of the fixed limit": [
+   94.3,
+   92.6,
+   95.8
+  ]
+ },
+ "M 14 d, error of 2 C": {
+  "accepted": [
+   0.1,
+   0.0,
+   0.2
+  ],
+  "rejected": [
+   73.5,
+   68.4,
+   78.4
+  ],
+  "wait": [
+   26.4,
+   21.6,
+   31.6
+  ],
+  "|D| above the tolerance (rejected, or wait)": [
+   97.9,
+   97.0,
+   98.6
+  ],
+  "alarm of the fixed limit": [
+   98.4,
+   97.7,
+   99.1
+  ]
+ },
+ "M 30 d, one fixed limit with 5% false alarms in the past year (C)": 0.72,
+ "M 30 d, error of 0 C": {
+  "accepted": [
+   62.1,
+   54.7,
+   69.2
+  ],
+  "rejected": [
+   0.1,
+   0.0,
+   0.3
+  ],
+  "wait": [
+   37.8,
+   30.7,
+   45.2
+  ],
+  "|D| above the tolerance (rejected, or wait)": [
+   3.0,
+   1.6,
+   4.7
+  ],
+  "alarm of the fixed limit": [
+   6.8,
+   4.3,
+   9.6
+  ]
+ },
+ "M 30 d, error of 0.5 C": {
+  "accepted": [
+   39.3,
+   33.9,
+   44.8
+  ],
+  "rejected": [
+   0.2,
+   0.1,
+   0.4
+  ],
+  "wait": [
+   60.5,
+   55.0,
+   65.9
+  ],
+  "|D| above the tolerance (rejected, or wait)": [
+   8.1,
+   6.0,
+   10.4
+  ],
+  "alarm of the fixed limit": [
+   22.7,
+   19.9,
+   25.7
+  ]
+ },
+ "M 30 d, error of 0.999 C": {
+  "accepted": [
+   2.8,
+   1.7,
+   4.2
+  ],
+  "rejected": [
+   3.4,
+   2.2,
+   4.7
+  ],
+  "wait": [
+   93.8,
+   91.1,
+   96.0
+  ],
+  "|D| above the tolerance (rejected, or wait)": [
+   50.1,
+   49.9,
+   50.4
+  ],
+  "alarm of the fixed limit": [
+   82.6,
+   80.0,
+   85.2
+  ]
+ },
+ "M 30 d, error of 1.001 C": {
+  "accepted": [
+   2.8,
+   1.7,
+   4.2
+  ],
+  "rejected": [
+   3.4,
+   2.3,
+   4.8
+  ],
+  "wait": [
+   93.8,
+   91.1,
+   96.0
+  ],
+  "|D| above the tolerance (rejected, or wait)": [
+   50.3,
+   50.1,
+   50.6
+  ],
+  "alarm of the fixed limit": [
+   82.7,
+   80.0,
+   85.3
+  ]
+ },
+ "M 30 d, error of 1.5 C": {
+  "accepted": [
+   0.1,
+   0.0,
+   0.2
+  ],
+  "rejected": [
+   42.0,
+   37.1,
+   47.1
+  ],
+  "wait": [
+   57.9,
+   52.8,
+   62.8
+  ],
+  "|D| above the tolerance (rejected, or wait)": [
+   92.4,
+   90.3,
+   94.3
+  ],
+  "alarm of the fixed limit": [
+   97.2,
+   96.0,
+   98.2
+  ]
+ },
+ "M 30 d, error of 2 C": {
+  "accepted": [
+   0.0,
+   0.0,
+   0.1
+  ],
+  "rejected": [
+   78.2,
+   73.2,
+   82.8
+  ],
+  "wait": [
+   21.8,
+   17.2,
+   26.8
+  ],
+  "|D| above the tolerance (rejected, or wait)": [
+   98.5,
+   97.7,
+   99.2
+  ],
+  "alarm of the fixed limit": [
+   99.4,
+   98.9,
+   99.8
+  ]
+ },
+ "M 14 d, two windows in a row with |D| above the tolerance in the same direction, error of 0 C: share of the pairs, station-years with at least one": [
+  [
+   1.5,
+   0.7,
+   2.6
+  ],
+  [
+   14.6,
+   7.9,
+   21.8
+  ]
+ ],
+ "M 14 d, two windows in a row with |D| above the tolerance in the same direction, error of 0.5 C: share of the pairs, station-years with at least one": [
+  [
+   4.8,
+   3.4,
+   6.5
+  ],
+  [
+   31.2,
+   24.3,
+   38.5
+  ]
+ ],
+ "M 14 d, two windows in a row with |D| above the tolerance in the same direction, error of 1.5 C: share of the pairs, station-years with at least one": [
+  [
+   85.3,
+   82.5,
+   88.0
+  ],
+  [
+   100.0,
+   100.0,
+   100.0
+  ]
+ ],
+ "M 14 d, two windows in a row with |D| above the tolerance in the same direction, error of 2 C: share of the pairs, station-years with at least one": [
+  [
+   96.6,
+   95.2,
+   97.8
+  ],
+  [
+   100.0,
+   100.0,
+   100.0
+  ]
+ ],
+ "M 14 d, healthy station: at least one window of the year with |D| above the tolerance": [
+  34.9,
+  25.4,
+  44.8
+ ],
+ "M 14 d, healthy station: number of such windows in a year of 26, mean over the locations": 1.1,
+ "M 14 d, healthy station, u(14) above 0.5 C: locations, share of windows with |D| above the tolerance, station-years with at least one": [
+  14,
+  [
+   15.3,
+   8.9,
+   22.1
+  ],
+  [
+   81.0,
+   59.5,
+   100.0
+  ]
+ ],
+ "M 14 d, healthy station, other locations: locations, share of windows with |D| above the tolerance, station-years with at least one": [
+  73,
+  [
+   2.3,
+   1.3,
+   3.3
+  ],
+  [
+   26.0,
+   16.7,
+   36.0
+  ]
+ ],
+ "N wrong just inside: error upward, error downward": [
+  [
+   3.0,
+   2.1,
+   4.2
+  ],
+  [
+   3.9,
+   2.7,
+   5.3
+  ]
+ ],
+ "N wrong just outside: error upward, error downward": [
+  [
+   3.0,
+   1.9,
+   4.4
+  ],
+  [
+   2.2,
+   1.4,
+   3.1
+  ]
+ ],
+ "N Williams, wrong just inside: windows, share with an error upward and downward": [
+  26,
+  0,
+  42
+ ],
+ "N 14 d, 11 western states: locations, healthy accepted, 2 C rejected": [
+  29,
+  [
+   23.6,
+   14.4,
+   33.7
+  ],
+  [
+   49.1,
+   39.9,
+   58.2
+  ]
+ ],
+ "N 14 d, other states: locations, healthy accepted, 2 C rejected": [
+  58,
+  [
+   66.6,
+   58.9,
+   74.1
+  ],
+  [
+   80.5,
+   75.5,
+   85.2
+  ]
+ ],
+ "N 30 d, 11 western states: locations, healthy accepted, 2 C rejected": [
+  29,
+  [
+   32.2,
+   21.6,
+   43.1
+  ],
+  [
+   55.7,
+   45.9,
+   65.1
+  ]
+ ],
+ "N 30 d, other states: locations, healthy accepted, 2 C rejected": [
+  58,
+  [
+   73.1,
+   65.6,
+   80.4
+  ],
+  [
+   84.0,
+   79.2,
+   88.5
+  ]
+ ],
+ "N locations by judged year, with a result": {
+  "2023": 84,
+  "2024": 17,
+  "2025": 16,
+  "2026": 9
+ },
+ "K 14 d, data, guard band alone, Eq. (4)": {
+  "accepted": [
+   63.7,
+   56.0,
+   71.1
+  ],
+  "rejected": [
+   76.9,
+   71.2,
+   82.2
+  ],
+  "inside": [
+   7.2,
+   5.7,
+   8.8
+  ],
+  "outside": [
+   6.4,
+   4.9,
+   8.1
+  ],
+  "one wrong neighbor, accepted": [
+   48.0,
+   41.8,
+   54.0
+  ],
+  "one wrong neighbor, inside": [
+   17.8,
+   16.1,
+   19.6
+  ],
+  "one wrong neighbor, outside": [
+   15.7,
+   13.7,
+   17.7
+  ]
+ },
+ "K 14 d, data, with the check of the neighbors, Eq. (4)": {
+  "accepted": [
+   52.3,
+   44.9,
+   59.6
+  ],
+  "rejected": [
+   70.0,
+   64.4,
+   75.3
+  ],
+  "inside": [
+   3.5,
+   2.7,
+   4.3
+  ],
+  "outside": [
+   2.6,
+   1.9,
+   3.4
+  ],
+  "one wrong neighbor, accepted": [
+   24.5,
+   20.0,
+   29.1
+  ],
+  "one wrong neighbor, inside": [
+   3.6,
+   3.0,
+   4.2
+  ],
+  "one wrong neighbor, outside": [
+   2.2,
+   1.7,
+   2.8
+  ]
+ },
+ "K 14 d, data, guard band alone, independent days": {
+  "accepted": [
+   80.0,
+   74.3,
+   85.3
+  ],
+  "rejected": [
+   87.1,
+   83.1,
+   90.8
+  ],
+  "inside": [
+   20.5,
+   18.9,
+   22.3
+  ],
+  "outside": [
+   19.4,
+   17.6,
+   21.4
+  ],
+  "one wrong neighbor, accepted": [
+   67.7,
+   62.3,
+   72.8
+  ],
+  "one wrong neighbor, inside": [
+   31.3,
+   30.0,
+   32.6
+  ],
+  "one wrong neighbor, outside": [
+   29.6,
+   27.8,
+   31.3
+  ]
+ },
+ "K 14 d, data, with the check of the neighbors, independent days": {
+  "accepted": [
+   70.4,
+   64.0,
+   76.4
+  ],
+  "rejected": [
+   82.0,
+   77.6,
+   86.1
+  ],
+  "inside": [
+   11.2,
+   10.0,
+   12.4
+  ],
+  "outside": [
+   9.6,
+   8.4,
+   11.0
+  ],
+  "one wrong neighbor, accepted": [
+   44.9,
+   39.6,
+   50.0
+  ],
+  "one wrong neighbor, inside": [
+   10.4,
+   9.6,
+   11.3
+  ],
+  "one wrong neighbor, outside": [
+   8.2,
+   7.3,
+   9.2
+  ]
+ },
+ "K 14 d, data, guard band alone, autoregressive": {
+  "accepted": [
+   73.7,
+   66.9,
+   80.1
+  ],
+  "rejected": [
+   82.8,
+   77.8,
+   87.5
+  ],
+  "inside": [
+   13.6,
+   11.9,
+   15.5
+  ],
+  "outside": [
+   12.6,
+   10.8,
+   14.5
+  ],
+  "one wrong neighbor, accepted": [
+   60.9,
+   54.8,
+   66.6
+  ],
+  "one wrong neighbor, inside": [
+   25.5,
+   23.8,
+   27.3
+  ],
+  "one wrong neighbor, outside": [
+   23.8,
+   21.7,
+   25.8
+  ]
+ },
+ "K 14 d, data, with the check of the neighbors, autoregressive": {
+  "accepted": [
+   63.4,
+   56.4,
+   70.3
+  ],
+  "rejected": [
+   77.1,
+   71.9,
+   82.0
+  ],
+  "inside": [
+   7.0,
+   6.0,
+   8.2
+  ],
+  "outside": [
+   5.9,
+   4.9,
+   7.1
+  ],
+  "one wrong neighbor, accepted": [
+   36.5,
+   31.2,
+   41.7
+  ],
+  "one wrong neighbor, inside": [
+   6.8,
+   6.0,
+   7.6
+  ],
+  "one wrong neighbor, outside": [
+   5.0,
+   4.2,
+   5.8
+  ]
+ },
+ "K 14 d, data, guard band alone, estimated correlations": {
+  "accepted": [
+   70.8,
+   63.8,
+   77.3
+  ],
+  "rejected": [
+   81.0,
+   75.8,
+   85.9
+  ],
+  "inside": [
+   11.4,
+   9.7,
+   13.2
+  ],
+  "outside": [
+   10.5,
+   8.7,
+   12.3
+  ],
+  "one wrong neighbor, accepted": [
+   57.2,
+   51.1,
+   63.1
+  ],
+  "one wrong neighbor, inside": [
+   22.9,
+   21.1,
+   24.8
+  ],
+  "one wrong neighbor, outside": [
+   21.1,
+   19.0,
+   23.2
+  ]
+ },
+ "K 14 d, data, with the check of the neighbors, estimated correlations": {
+  "accepted": [
+   59.4,
+   52.4,
+   66.4
+  ],
+  "rejected": [
+   74.7,
+   69.4,
+   79.8
+  ],
+  "inside": [
+   5.9,
+   4.9,
+   6.9
+  ],
+  "outside": [
+   4.9,
+   3.9,
+   5.9
+  ],
+  "one wrong neighbor, accepted": [
+   32.6,
+   27.5,
+   37.7
+  ],
+  "one wrong neighbor, inside": [
+   5.7,
+   5.0,
+   6.5
+  ],
+  "one wrong neighbor, outside": [
+   4.0,
+   3.3,
+   4.7
+  ]
+ },
+ "K 14 d, data, guard band alone, autoregressive and yearly mean": {
+  "accepted": [
+   71.1,
+   64.1,
+   77.7
+  ],
+  "rejected": [
+   81.5,
+   76.4,
+   86.2
+  ],
+  "inside": [
+   10.8,
+   9.2,
+   12.6
+  ],
+  "outside": [
+   9.8,
+   8.1,
+   11.6
+  ],
+  "one wrong neighbor, accepted": [
+   56.9,
+   51.0,
+   62.8
+  ],
+  "one wrong neighbor, inside": [
+   22.6,
+   20.9,
+   24.3
+  ],
+  "one wrong neighbor, outside": [
+   20.7,
+   18.6,
+   22.7
+  ]
+ },
+ "K 14 d, data, with the check of the neighbors, autoregressive and yearly mean": {
+  "accepted": [
+   59.9,
+   52.8,
+   66.9
+  ],
+  "rejected": [
+   75.2,
+   69.8,
+   80.1
+  ],
+  "inside": [
+   5.5,
+   4.6,
+   6.5
+  ],
+  "outside": [
+   4.4,
+   3.5,
+   5.4
+  ],
+  "one wrong neighbor, accepted": [
+   32.0,
+   27.1,
+   36.9
+  ],
+  "one wrong neighbor, inside": [
+   5.4,
+   4.7,
+   6.2
+  ],
+  "one wrong neighbor, outside": [
+   3.7,
+   3.0,
+   4.4
+  ]
+ },
+ "K 14 d, data, guard band alone, estimated correlations and yearly mean": {
+  "accepted": [
+   68.4,
+   61.3,
+   75.1
+  ],
+  "rejected": [
+   79.7,
+   74.4,
+   84.6
+  ],
+  "inside": [
+   9.3,
+   7.7,
+   11.0
+  ],
+  "outside": [
+   8.4,
+   6.8,
+   10.2
+  ],
+  "one wrong neighbor, accepted": [
+   53.3,
+   47.2,
+   59.1
+  ],
+  "one wrong neighbor, inside": [
+   20.5,
+   18.7,
+   22.3
+  ],
+  "one wrong neighbor, outside": [
+   18.6,
+   16.5,
+   20.6
+  ]
+ },
+ "K 14 d, data, with the check of the neighbors, estimated correlations and yearly mean": {
+  "accepted": [
+   56.8,
+   49.8,
+   63.8
+  ],
+  "rejected": [
+   73.2,
+   67.8,
+   78.3
+  ],
+  "inside": [
+   4.8,
+   4.0,
+   5.7
+  ],
+  "outside": [
+   3.8,
+   3.0,
+   4.7
+  ],
+  "one wrong neighbor, accepted": [
+   28.9,
+   24.2,
+   33.7
+  ],
+  "one wrong neighbor, inside": [
+   4.8,
+   4.1,
+   5.5
+  ],
+  "one wrong neighbor, outside": [
+   3.1,
+   2.5,
+   3.8
+  ]
+ }
+}

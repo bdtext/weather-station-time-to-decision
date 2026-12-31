@@ -1,0 +1,6 @@
+% of the judged windows, mean over the locations
+season           winter  spring  summer  autumn
+inside: reject      4.4     3.5     3.3     2.8
+outside: accept     2.1     2.5     3.2     2.6
+healthy: accept    54.7    54.4    51.9    56.6
+twice: reject      74.2    73.9    71.4    74.4

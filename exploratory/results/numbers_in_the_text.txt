@@ -1,0 +1,50 @@
+SECTION 4.1 AND TABLE 2, DATA
+  old locations: 66, tested stations: 73, neighbors: 331, station-years: 73, without enough trusted neighbors: 0
+  new locations: 21, tested stations: 21, neighbors: 97, station-years: 76, without enough trusted neighbors: 16
+  states: 40; data files with a checksum: 1,912
+  mean distance of the trusted neighbors: 57 km; trusted neighbors per station-year: 4.4 (3 to 6)
+
+TABLE 3, PASS MARKS FOR ALL, OLD AND NEW LOCATIONS
+  all: mark Main 1: 3.5% (2.7 to 4.3) and 2.6% (1.9 to 3.4); mark Main 2: 16.0% (11.2 to 21.0) and 11.5% (8.5 to 14.5); mark 3: 3.6% (3.0 to 4.2) and 2.2% (1.7 to 2.8); mark 4: 59.5% (52.1 to 66.7) and 74.6% (69.1 to 79.8); mark 5: 9.6% (7.5 to 11.9)
+  old: mark Main 1: 3.7% (2.7 to 4.7) and 2.7% (1.9 to 3.7); mark Main 2: 17.8% (11.9 to 23.9) and 12.6% (8.9 to 16.5); mark 3: 3.6% (2.8 to 4.4) and 2.2% (1.6 to 2.8); mark 4: 63.0% (54.2 to 71.2) and 79.2% (73.5 to 84.3); mark 5: 9.2% (6.7 to 12.1)
+  new: mark Main 1: 2.8% (2.1 to 3.6) and 2.3% (1.6 to 3.0); mark Main 2: 10.4% (4.1 to 17.0) and 7.7% (4.0 to 11.5); mark 3: 3.5% (2.9 to 4.3) and 2.3% (1.5 to 3.1); mark 4: 48.4% (34.7 to 62.3) and 60.2% (48.3 to 71.8); mark 5: 10.6% (7.3 to 14.4)
+
+TABLE 4, COMPARISON TIME (healthy accepted, 2 C rejected; locations whose predicted chance reaches 50% and 80% for accepting, 50% and 80% for rejecting)
+   7 days: 42.7% 63.6%; 39 19; 68 36
+  10 days: 48.7% 67.8%; 49 27; 72 37
+  14 days: 52.3% 70.0%; 53 30; 74 45
+  21 days: 57.3% 73.2%; 61 36; 80 51
+  30 days: 59.5% 74.6%; 64 39; 81 54
+  45 days: 61.9% 75.8%; 68 41; 81 57
+
+SECTION 5.2, SECOND TEST, 14 DAYS
+  healthy windows rejected: 0.2% (0.0 to 0.4); error of half the tolerance still accepted: 31.1% (26.1 to 36.4)
+  errors of 1.5, 2 and 3 C rejected: 35%, 70%, 89%
+  locations with more than 10% wrong decisions just inside: 5; more than 5%: 21; highest: 21% at AZ_Williams_35_NNW
+  windows that wait at the limit: 94%
+  mean difference in the judged year: AZ_Williams_35_NNW -0.7 C, Asheville -0.6 C, OH_Wooster_3_SSE +0.3 C
+  healthy windows accepted with one wrong neighbor: 24.5% (20.0 to 29.1)
+  new locations, 30 days: healthy accepted 48.4% (34.7 to 62.3); only station-years with a result: healthy accepted 58.3% (43.0 to 72.6), 2 C rejected 73.6% (62.8 to 83.6)
+  tolerance 0.5 C: healthy accepted 10%, twice the tolerance rejected 35%, wrong inside 3.6%, outside 0.9%
+  tolerance 0.75 C: healthy accepted 32%, twice the tolerance rejected 56%, wrong inside 3.5%, outside 1.9%
+  tolerance 1.5 C: healthy accepted 77%, twice the tolerance rejected 84%, wrong inside 3.4%, outside 3.0%
+  tolerance 2.0 C: healthy accepted 86%, twice the tolerance rejected 89%, wrong inside 3.4%, outside 3.2%
+
+SECTION 5.3
+  healthy accepted after 1, 7, 14, 45 days: 13%, 43%, 52%, 62%; median with the same guard band after 45 days: 40%
+
+SECTION 5.4, PREDICTED AND OBSERVED SHARE
+  ten groups, predicted and observed (%): 1 1; 15 14; 26 25; 34 33; 46 49; 55 58; 65 64; 76 66; 86 82; 97 93
+  average error after 14 days: 9.6% (7.5 to 11.9); largest: 57 points at Asheville, 56 points at OH_Wooster_3_SSE
+  observed share within the predicted 90% range, 7 days: 87%
+  observed share within the predicted 90% range, 14 days: 90%
+  observed share within the predicted 90% range, 30 days: 91%
+  largest u at which a healthy station can be accepted (14 days, T = 1 C): 0.575 C; u for a chance of 80%: 0.331 C
+
+SECTION 6.3, STATIONS AT LEAST 100 m ABOVE THEIR TRUSTED NEIGHBORS
+  high: 23 locations, mean u(14) 0.51 C, healthy accepted 34% (station-years with a result)
+  others: 64 locations, mean u(14) 0.32 C, healthy accepted 61% (station-years with a result)
+
+SECTION 7.2, A NETWORK WHOSE TRUE CHANGES FOLLOW A NORMAL DISTRIBUTION (14 days, 1 C, mean 0)
+  standard deviation 0.5 C: outside the tolerance 4.5%; accepted 36%, of these wrong 0.1%; rejected 1.0%, of these wrong 44%
+  standard deviation 1.0 C: outside the tolerance 31.7%; accepted 22%, of these wrong 0.8%; rejected 11.1%, of these wrong 4%

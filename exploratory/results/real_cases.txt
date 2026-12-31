@@ -1,0 +1,116 @@
+
+Perryton, judged 2023, past years 2026 and 2025, 8 trusted neighbors, tolerance 1.0 C: u 0.547, guard band 0.951 C; {'reject': 21, 'wait': 5}
+     start     D  suspicious decision
+2023-01-01 -1.41           3     wait
+2023-01-15 -1.19           3     wait
+2023-01-29 -1.91           1     wait
+2023-02-12 -1.91           3     wait
+2023-02-26 -2.53           2     wait
+2023-03-12 -3.04           1   reject
+2023-03-26 -2.94           3   reject
+2023-04-09 -3.02           2   reject
+2023-04-23 -3.46           0   reject
+2023-05-07 -2.80           1   reject
+2023-05-21 -3.71           2   reject
+2023-06-04 -4.73           2   reject
+2023-06-18 -3.84           2   reject
+2023-07-02 -3.97           2   reject
+2023-07-16 -4.34           5   reject
+2023-07-30 -4.70           5   reject
+2023-08-13 -4.73           5   reject
+2023-08-27 -4.57           4   reject
+2023-09-10 -4.20           3   reject
+2023-09-24 -4.31           4   reject
+2023-10-08 -4.18           2   reject
+2023-10-22 -4.56           5   reject
+2023-11-05 -4.30           6   reject
+2023-11-19 -3.87           3   reject
+2023-12-03 -3.81           3   reject
+2023-12-17 -3.98           3   reject
+
+Perryton, judged 2024, past years 2026 and 2025, 8 trusted neighbors, tolerance 1.0 C: u 0.547, guard band 0.951 C; {'not judged': 12, 'reject': 9, 'wait': 5}
+     start      D  suspicious   decision
+2024-01-01  -4.00           3     reject
+2024-01-15  -4.34           1     reject
+2024-01-29  -4.07           4     reject
+2024-02-12  -4.61           3     reject
+2024-02-26  -4.70           2     reject
+2024-03-11  -4.61           2     reject
+2024-03-25 -11.57           1     reject
+2024-04-08 -22.26           2     reject
+2024-04-22 -22.86           3     reject
+2024-05-06    NaN           0 not judged
+2024-05-20    NaN           4 not judged
+2024-06-03    NaN           3 not judged
+2024-06-17    NaN           3 not judged
+2024-07-01    NaN           4 not judged
+2024-07-15    NaN           2 not judged
+2024-07-29    NaN           2 not judged
+2024-08-12    NaN           3 not judged
+2024-08-26    NaN           4 not judged
+2024-09-09    NaN           5 not judged
+2024-09-23    NaN           3 not judged
+2024-10-07    NaN           2 not judged
+2024-10-21   0.55           3       wait
+2024-11-04   0.41           5       wait
+2024-11-18   0.19           3       wait
+2024-12-02   0.48           3       wait
+2024-12-16  -0.26           3       wait
+
+Stillwater, judged 2025, past years 2023 and 2024, 8 trusted neighbors, tolerance 1.0 C: u 0.139, guard band 0.241 C; {'wait': 18, 'accept': 8}
+     start     D  suspicious decision
+2025-01-01  0.21           5   accept
+2025-01-15  0.04           7   accept
+2025-01-29  0.03           3   accept
+2025-02-12  0.18           5   accept
+2025-02-26  0.31           1   accept
+2025-03-12  0.10           1   accept
+2025-03-26 -0.49           1   accept
+2025-04-09 -0.78           2     wait
+2025-04-23 -0.88           2     wait
+2025-05-07 -0.92           2     wait
+2025-05-21 -1.02           3     wait
+2025-06-04 -1.01           1     wait
+2025-06-18 -0.88           2     wait
+2025-07-02 -0.95           4     wait
+2025-07-16 -0.65           6   accept
+2025-07-30 -0.77           2     wait
+2025-08-13 -0.77           5     wait
+2025-08-27 -0.79           2     wait
+2025-09-10 -0.78           4     wait
+2025-09-24 -0.77           1     wait
+2025-10-08 -0.76           3     wait
+2025-10-22 -0.94           1     wait
+2025-11-05 -0.93           4     wait
+2025-11-19 -0.89           4     wait
+2025-12-03 -0.97           1     wait
+2025-12-17 -0.81           3     wait
+
+Stillwater, judged 2025, past years 2023 and 2024, 8 trusted neighbors, tolerance 0.5 C: u 0.139, guard band 0.241 C; {'reject': 12, 'wait': 10, 'accept': 4}
+     start     D  suspicious decision
+2025-01-01  0.21           5     wait
+2025-01-15  0.04           7   accept
+2025-01-29  0.03           3   accept
+2025-02-12  0.18           5   accept
+2025-02-26  0.31           1     wait
+2025-03-12  0.10           1   accept
+2025-03-26 -0.49           1     wait
+2025-04-09 -0.78           2     wait
+2025-04-23 -0.88           2   reject
+2025-05-07 -0.92           2   reject
+2025-05-21 -1.02           3   reject
+2025-06-04 -1.01           1   reject
+2025-06-18 -0.88           2   reject
+2025-07-02 -0.95           4   reject
+2025-07-16 -0.65           6     wait
+2025-07-30 -0.77           2     wait
+2025-08-13 -0.77           5     wait
+2025-08-27 -0.79           2     wait
+2025-09-10 -0.78           4     wait
+2025-09-24 -0.77           1     wait
+2025-10-08 -0.76           3   reject
+2025-10-22 -0.94           1   reject
+2025-11-05 -0.93           4   reject
+2025-11-19 -0.89           4   reject
+2025-12-03 -0.97           1   reject
+2025-12-17 -0.81           3   reject
